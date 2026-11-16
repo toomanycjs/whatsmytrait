@@ -73,3 +73,11 @@ Added: /guides/dog-people-vs-cat-people/ (Gosling, Sandy and Potter, 2010; draft
 Changed: /guides/what-the-big-five-measures/ and /traits/extraversion/ each gain a sentence linking to the guide.
 
 Searches targeted: dog people vs cat people personality, are dog people more extroverted, cat people personality traits, dog person or cat person study.
+
+## 16 November 2026: content release 2, Did coal mining shape personality?
+
+Added: /guides/coal-mining-and-personality/ (Obschonka and colleagues, 2018; draft from the owner's Claude Doc, figures checked against the working paper's text and tables). The facet statements for conscientiousness, the rest of release 2, went live on 8 November.
+
+Changed: /guides/britain-personality-map/ gains a sentence in "Why places might differ" and a related link to the guide; /traits/neuroticism/ and /traits/conscientiousness/ each gain a sentence linking to it.
+
+Searches targeted: coal mining personality, industrial revolution personality study, in the shadow of coal, neuroticism coal mining areas, regional personality England and Wales.

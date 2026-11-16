@@ -3,6 +3,7 @@ title: "Personality map of Britain: most open and friendly places"
 description: "A study of 386,375 people mapped the Big Five across Britain. London is most open, much of Scotland most agreeable and calm, Wales least steady."
 question: "Where in Britain are people most open, friendly and calm?"
 pubDate: 2026-11-08
+updatedDate: 2026-11-16
 test:
   href: /tests/big-five/short/
   label: Take the Big Five in five minutes
@@ -12,9 +13,9 @@ related:
     note: The study ranks areas by percentile; your result ranks you among people.
   - href: /guides/can-personality-change/
     title: Can personality change?
-  - href: /guides/what-the-big-five-measures/
-    title: What the Big Five measures
-    note: The five traits the map is drawn from.
+  - href: /guides/coal-mining-and-personality/
+    title: Did coal mining shape personality?
+    note: How the Industrial Revolution may have left a mark on regional personality.
 sources:
   - reference: "Rentfrow, P. J., Jokela, M., & Lamb, M. E. (2015). Regional personality differences in Great Britain. PLOS ONE, 10(3), e0122245."
     doi: 10.1371/journal.pone.0122245
@@ -50,7 +51,7 @@ Treat single-area extremes with care. The Isles of Scilly topped agreeableness a
 
 ## Why places might differ
 
-The authors offer three explanations and say plainly that none has been tested here. People may move to places that suit them: a city draws the curious and sociable. Places may shape the people who live there through local norms and social life. And physical surroundings, from population density to landscape, may play a part. The study had no data following people over time, so it cannot say which matters most.
+The authors offer three explanations and say plainly that none has been tested here. People may move to places that suit them: a city draws the curious and sociable. Places may shape the people who live there through local norms and social life. And physical surroundings, from population density to landscape, may play a part. The study had no data following people over time, so it cannot say which matters most. A later study by some of the same researchers tested one kind of explanation directly, tracing part of the pattern to where large coal-based industries stood two centuries ago: see [did coal mining shape personality?](/guides/coal-mining-and-personality/)
 
 ## What regional scores line up with
 
