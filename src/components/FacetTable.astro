@@ -1,0 +1,60 @@
+---
+// One Big Five domain's six facets as a table for the 30 facets guide:
+// the facet (linked to its page), the name textbooks often use, and the
+// one-line description the domain page gives it. Everything comes from the
+// trait files, so the guide cannot drift from the facet pages.
+//
+// Textbook names: the IPIP comparison table for the IPIP-NEO facets,
+// https://ipip.ori.org/newNEO_FacetsTable.htm (saved in docs/sources/ipip/),
+// checked 16 November 2026. Only names that differ from the site's are
+// listed; facets the site renamed show their published name instead.
+import { agreeableness } from '../traits/agreeableness';
+import { conscientiousness } from '../traits/conscientiousness';
+import { extraversion } from '../traits/extraversion';
+import { neuroticism } from '../traits/neuroticism';
+import { openness } from '../traits/openness';
+import { FACET_SPECS } from '../traits/facets';
+
+interface Props {
+	domain: 'openness' | 'conscientiousness' | 'extraversion' | 'agreeableness' | 'neuroticism';
+}
+
+const DOMAINS = { openness, conscientiousness, extraversion, agreeableness, neuroticism };
+const TEXTBOOK: Record<string, string> = {
+	Anger: 'Angry hostility',
+	Immoderation: 'Impulsiveness',
+	Friendliness: 'Warmth',
+	'Activity level': 'Activity',
+	Cheerfulness: 'Positive emotions',
+	Imagination: 'Fantasy',
+	'Artistic interests': 'Aesthetics',
+	Emotionality: 'Feelings',
+	Adventurousness: 'Actions',
+	Intellect: 'Ideas',
+	Liberalism: 'Values',
+	Morality: 'Straightforwardness',
+	Cooperation: 'Compliance',
+	Sympathy: 'Tender-mindedness',
+	'Self-efficacy': 'Competence',
+	Orderliness: 'Order',
+	Cautiousness: 'Deliberation',
+};
+
+const { domain } = Astro.props;
+const d = DOMAINS[domain];
+const sentence = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const rows = d.facets.map((f) => {
+	const spec = FACET_SPECS.find((s) => s.name === f.name);
+	const also = spec?.publishedName ? `${spec.publishedName} (the published name)` : TEXTBOOK[f.name] ?? '';
+	return { ...f, also };
+});
+---
+
+<div class="table-scroll"><table>
+	<thead><tr><th>Facet</th><th>Also called</th><th>In one line</th></tr></thead>
+	<tbody>
+		{rows.map((r) => (
+			<tr><td><a href={r.href}>{r.name}</a></td><td>{r.also}</td><td>{sentence(r.line)}</td></tr>
+		))}
+	</tbody>
+</table></div>

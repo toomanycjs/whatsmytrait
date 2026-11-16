@@ -184,7 +184,7 @@ export const needForCognition = singleTrait({
 	related: [
 		{ href: '/traits/intellect/', title: 'Intellect', note: 'The openness facet about enjoying ideas.' },
 		{ href: '/traits/openness/', title: 'Openness to experience', note: 'The broad trait it sits closest to.' },
-		{ href: '/for-teachers-and-researchers/', title: 'For teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
+		{ href: '/for-teachers-and-researchers/', title: 'For students, teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
 	],
 	faqs: [
 		{ q: 'Is need for cognition the same as intelligence?', a: 'No. It measures how much you enjoy and seek out effortful thinking, not how well you think. The two are related, and people who enjoy thinking get more practice at it, but a very able person can dislike hard thinking and a person who loves it can find it difficult.' },
@@ -230,7 +230,7 @@ export const selfMonitoring = singleTrait({
 	related: [
 		{ href: '/traits/extraversion/', title: 'Extraversion', note: 'The broad trait it overlaps with.' },
 		{ href: '/tests/introvert-or-extrovert/', title: 'Introvert or extrovert?', note: 'Twenty statements on the one scale everyone asks about.' },
-		{ href: '/for-teachers-and-researchers/', title: 'For teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
+		{ href: '/for-teachers-and-researchers/', title: 'For students, teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
 	],
 	faqs: [
 		{ q: 'Is high self-monitoring the same as being fake?', a: 'No. Self-monitoring is about how much you watch and adjust the impression you make to suit the situation. High self-monitors are flexible and socially attuned; low self-monitors are consistent and direct. Neither end is more honest, and both have costs and benefits.' },
@@ -331,7 +331,7 @@ export const locusOfControl = singleTrait({
 	related: [
 		{ href: '/traits/self-efficacy/', title: 'Self-efficacy', note: 'The conscientiousness facet about feeling capable.' },
 		{ href: '/tests/need-for-cognition/', title: 'Need for cognition test', note: 'Another classic scale from psychology courses.' },
-		{ href: '/for-teachers-and-researchers/', title: 'For teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
+		{ href: '/for-teachers-and-researchers/', title: 'For students, teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
 	],
 	faqs: [
 		{ q: 'What is the difference between internal and external?', a: 'An internal locus of control is the belief that what happens to you is mostly the result of your own ability, effort and choices. An external locus of control is the belief that it is mostly down to luck, fate or other people. Most people sit somewhere between the two, and this scale places you along that line.' },

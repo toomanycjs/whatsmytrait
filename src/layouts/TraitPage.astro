@@ -98,6 +98,7 @@ const citations = content.predicts.map((p) => p.cite).filter((c, i, all) => all.
 					<ul>
 						{content.facets.map((f) => <li>{f.href ? <a href={f.href}>{f.name}</a> : <strong>{f.name}</strong>}: {f.line}</li>)}
 					</ul>
+					{content.facetsNote && <p>{content.facetsNote.before}<a href={content.facetsNote.href}>{content.facetsNote.label}</a>{content.facetsNote.after}</p>}
 				</div>
 			</div>
 		</section>

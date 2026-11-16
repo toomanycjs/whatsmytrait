@@ -8,6 +8,7 @@ export const conscientiousness: TraitContent = {
 	name: 'Conscientiousness',
 	subtitle: 'One of the Big Five.',
 	breadcrumb: 'Conscientiousness',
+	facetsNote: { before: 'All thirty facets of the five traits, with the other names textbooks give them, are in ', label: 'the 30 facets of the Big Five', href: '/guides/big-five-facets-list/', after: '.' },
 	seeAlso: [{ before: 'Former coal-industry areas of England and Wales score a little lower on conscientiousness on average, especially its orderly side; ', label: 'did coal mining shape personality?', href: '/guides/coal-mining-and-personality/', after: ' has the study.' }, { before: 'Between the trait and its six facets sit two broader aspects, industriousness and orderliness, measured in the ', label: 'Big Five aspects test', href: '/tests/big-five-aspects/', after: '.' }],
 	summary: 'Conscientiousness is the tendency to be organised, persistent, careful and dutiful: to plan, to finish, to keep things in order and to think before acting. It is the Big Five trait with the broadest record of predicting how people do at work and how long they live, and the one most people wish they had more of.',
 	notMean: [

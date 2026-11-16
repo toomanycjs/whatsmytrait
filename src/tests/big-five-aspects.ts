@@ -127,6 +127,7 @@ export const bigFiveAspects: TestContent = {
 		100: 'Whether the feelings a painting or a picture expresses tend to pass you by.',
 	},
 	testRetest: 'The IPIP table for these scales gives no sample size and no test-retest figure. Ten items per aspect is enough for a fair reading, but an aspect score moves more between attempts than the 20-item trait score above it.',
+	seeAlso: [{ before: 'How the ten aspects sit between the five traits and their thirty facets is set out in ', label: 'the 30 facets of the Big Five', href: '/guides/big-five-facets-list/', after: '.' }],
 	related: [
 		{ href: '/tests/big-five/', title: 'The Big Five, with the facets', note: 'The 120-item test: thirty facets, with percentiles.' },
 		{ href: '/traits/', title: 'The five traits explained', note: 'One page per trait, with its facets.' },

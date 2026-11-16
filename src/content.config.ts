@@ -21,6 +21,8 @@ const articleSchema = z.object({
 	sources: z.array(z.object({ reference: z.string(), doi: z.string().optional(), url: z.string().optional() })).default([]),
 	/** A population strip to show, with the reader's marker if a result is saved. */
 	strip: z.object({ instrument: z.string(), scale: z.string(), label: z.string(), testHref: z.string() }).optional(),
+	/** Questions and answers shown under the article and output as FAQPage schema. */
+	faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
 });
 
 const guides = defineCollection({

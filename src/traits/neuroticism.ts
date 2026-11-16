@@ -8,6 +8,7 @@ export const neuroticism: TraitContent = {
 	name: 'Neuroticism',
 	subtitle: 'One of the Big Five. The 50-item markers score the same trait the other way up, as emotional stability.',
 	breadcrumb: 'Neuroticism',
+	facetsNote: { before: 'All thirty facets of the five traits, with the other names textbooks give them, are in ', label: 'the 30 facets of the Big Five', href: '/guides/big-five-facets-list/', after: '.' },
 	seeAlso: [{ before: 'Area averages differ too: parts of England and Wales built on 19th-century coal industry score higher on neuroticism today, as ', label: 'did coal mining shape personality?', href: '/guides/coal-mining-and-personality/', after: ' explains.' }, { before: 'Between the trait and its six facets sit two broader aspects, volatility and withdrawal, measured in the ', label: 'Big Five aspects test', href: '/tests/big-five-aspects/', after: '.' }],
 	summary: 'Neuroticism is how readily negative feelings arise and how long they last: worry, irritation, low mood, self-consciousness and the sense of being overwhelmed. Emotional stability is the same scale read from the other end. High scorers feel setbacks keenly and take longer to settle; low scorers stay calm and recover quickly. It is a tendency everyone has to some degree, and the average person sits in the middle.',
 	notMean: [

@@ -8,6 +8,7 @@ export const extraversion: TraitContent = {
 	name: 'Extraversion',
 	subtitle: 'One of the Big Five. Low scores are what people mean by introversion.',
 	breadcrumb: 'Extraversion',
+	facetsNote: { before: 'All thirty facets of the five traits, with the other names textbooks give them, are in ', label: 'the 30 facets of the Big Five', href: '/guides/big-five-facets-list/', after: '.' },
 	seeAlso: [{ before: 'On average, people who call themselves dog people score a little higher on extraversion than cat people do; the ', label: 'dog people vs cat people guide', href: '/guides/dog-people-vs-cat-people/', after: ' has the figures.' }, { before: 'Between the trait and its six facets sit two broader aspects, enthusiasm and assertiveness, measured in the ', label: 'Big Five aspects test', href: '/tests/big-five-aspects/', after: '.' }, { before: 'How much people adjust the way they come across to suit the room is a related idea from social psychology, measured by the ', label: 'self-monitoring test', href: '/tests/self-monitoring/', after: '.' }],
 	summary: 'Extraversion is the tendency to seek company, stimulation and positive excitement: to be sociable, talkative, assertive, active and cheerful. Introversion is simply the low end of the same scale, not a separate type. Most people are somewhere in the middle, which is why the word ambivert gets used.',
 	notMean: [

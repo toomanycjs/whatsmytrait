@@ -45,7 +45,7 @@ if (d.strip && DATA[d.strip.instrument]) {
 const { Content } = await render(entry);
 ---
 
-<Page title={d.title} description={d.description} breadcrumb={d.question ?? d.title} ogType="article">
+<Page title={d.title} description={d.description} breadcrumb={d.question ?? d.title} ogType="article" faqs={d.faqs}>
 	<JsonLd slot="head" nodes={[article]} />
 	<section class="page-head">
 		<div class="wrap row">
@@ -89,6 +89,21 @@ const { Content } = await render(entry);
 			</div>
 		</div>
 	</section>
+	{d.faqs && d.faqs.length > 0 && (
+		<section class="section faq">
+			<div class="wrap row">
+				<div class="aside"><h2>Questions people ask</h2></div>
+				<div class="main">
+					{d.faqs.map((f) => (
+						<Fragment>
+							<h3>{f.q}</h3>
+							<p>{f.a}</p>
+						</Fragment>
+					))}
+				</div>
+			</div>
+		</section>
+	)}
 	<section class="section">
 		<div class="wrap row">
 			<div class="aside"><h2>Read next</h2></div>

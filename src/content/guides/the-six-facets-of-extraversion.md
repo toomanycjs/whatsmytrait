@@ -3,6 +3,7 @@ title: "The six facets of extraversion, explained"
 description: "Extraversion is six related tendencies: friendliness, gregariousness, assertiveness, activity level, excitement-seeking and cheerfulness, and the 120-item test scores each one separately."
 question: "What are the six facets of extraversion?"
 pubDate: 2026-11-03
+updatedDate: 2026-11-16
 test:
   href: /tests/big-five/
   label: Take the Big Five test
@@ -47,4 +48,4 @@ A facet is four items, so each facet score is coarser than the domain score and 
 
 The strip shows where your overall extraversion sits among 410,376 people who took the same inventory. Under it the test lists the six facets, and the pattern tells you more than the total. Someone at the 50th percentile overall may be there because every facet is middling, or because high cheerfulness and friendliness balance low assertiveness and excitement-seeking, and those are different people.
 
-The Big Five test takes about twelve minutes and scores all thirty facets. Each facet of extraversion has its own page explaining what a high and a low score look like.
+The Big Five test takes about twelve minutes and scores all thirty facets. The other twenty-four, across all five traits, are listed in [the 30 facets of the Big Five](/guides/big-five-facets-list/). Each facet of extraversion has its own page explaining what a high and a low score look like.

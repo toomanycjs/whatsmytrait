@@ -81,3 +81,11 @@ Added: /guides/coal-mining-and-personality/ (Obschonka and colleagues, 2018; dra
 Changed: /guides/britain-personality-map/ gains a sentence in "Why places might differ" and a related link to the guide; /traits/neuroticism/ and /traits/conscientiousness/ each gain a sentence linking to it.
 
 Searches targeted: coal mining personality, industrial revolution personality study, in the shadow of coal, neuroticism coal mining areas, regional personality England and Wales.
+
+## 16 November 2026: content release 3, The 30 facets of the Big Five
+
+Added: /guides/big-five-facets-list/ (MDX: one table per trait built from the trait files, so it cannot drift; textbook names checked against the IPIP comparison table; the ten aspects; a visible FAQ with FAQPage schema, which guides can now carry). The facet statements for extraversion, also in release 3, went live on 8 November.
+
+Changed: the teachers page is renamed "For students, teachers and researchers" (same URL, new footer label) and links to the guide; each of the five trait pages gains a sentence under its facet list; /traits/, /tests/big-five-aspects/ and /guides/the-six-facets-of-extraversion/ link to it.
+
+Searches targeted: big five facets list, 30 facets of the big five, modesty is a facet of, facets of conscientiousness, facets of neuroticism, NEO facets alternative names, big five aspects vs facets.
