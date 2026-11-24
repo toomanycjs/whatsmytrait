@@ -1,0 +1,90 @@
+---
+title: "Rosenberg Self-Esteem Scale scoring: a worked example"
+description: "Score each of the 10 statements, reverse five of them, and add them up. The two scoring conventions, a worked example, and why there are no official cut-offs."
+question: "How to score the Rosenberg Self-Esteem Scale"
+pubDate: 2026-11-24
+test:
+  href: /tests/self-esteem/
+  label: Take the self-esteem test
+related:
+  - href: /guides/what-a-rosenberg-score-means/
+    title: What does a Rosenberg self-esteem score mean?
+    note: How the scale is built and what a score does not mean.
+  - href: /guides/self-esteem-vs-confidence/
+    title: Self-esteem vs confidence
+    note: Worth and ability are different things, and the scale measures the first.
+  - href: /for-teachers-and-researchers/
+    title: For students, teachers and researchers
+    note: Every instrument on the site, with its scoring key and licence.
+sources:
+  - reference: "Rosenberg, M. (1965). Society and the adolescent self-image. Princeton, NJ: Princeton University Press."
+  - reference: "University of Maryland, Department of Sociology. Using the Rosenberg Self-Esteem Scale: the statements, the scoring instructions and the public domain notice."
+    url: https://socy.umd.edu/about-us/using-rosenberg-self-esteem-scale
+  - reference: "University of Maryland, Department of Sociology. Rosenberg Scale FAQ, on cut-offs for high and low self-esteem."
+    url: https://socy.umd.edu/quick-links/rosenberg-scale-faq-0
+  - reference: "Schmitt, D. P., & Allik, J. (2005). Simultaneous administration of the Rosenberg Self-Esteem Scale in 53 nations: Exploring the universal and culture-specific features of global self-esteem. Journal of Personality and Social Psychology, 89(4), 623-642."
+    doi: 10.1037/0022-3514.89.4.623
+  - reference: "Stambor, Z. (2005). People rate their self-esteem high across cultures. Monitor on Psychology, 36(11), 13."
+    url: https://www.apa.org/monitor/dec05/cultures
+faqs:
+  - q: Is the Rosenberg scale free to use?
+    a: Yes. The University of Maryland, where Morris Rosenberg taught, says the scale is in the public domain and can be used without charge and without asking permission, including in translation or adapted, with the usual scholarly credit. Cite Rosenberg (1965).
+  - q: Which items are reverse scored?
+    a: The five negatively worded statements. On the form the University of Maryland publishes, which this site follows, those are statements 3, 5, 8, 9 and 10. Some copies print the statements in a different order, so check the wording rather than the number.
+  - q: What is a normal score?
+    a: There is no official normal range. The University of Maryland says there are no discrete cut-off points for high and low self-esteem. Average scores in all 53 nations of the largest cross-national study sat above the middle of the scale, so a score at the midpoint, 15 out of 30 or 25 out of 40, is lower than most people's.
+  - q: Can I use a five-point scale?
+    a: You can, but the totals change, so the result can no longer be compared with scores from the standard four-point version. The University of Maryland notes that some researchers use five- or seven-point answers and that the range then varies. If you want comparable scores, keep the four answers.
+---
+
+import RosenbergStatements from '../../components/RosenbergStatements.astro';
+import RosenbergWorkedExample from '../../components/RosenbergWorkedExample.astro';
+
+Score each statement from 0 to 3 (or 1 to 4), reverse the five negatively worded ones, and add them up. Totals run from 0 to 30 (or 10 to 40), higher means higher self-esteem, and there are no official cut-offs.
+
+## The ten statements
+
+Each statement is answered strongly agree, agree, disagree or strongly disagree. Five are worded positively and five negatively, and the negative five are reversed before adding up. The numbers follow the form the University of Maryland publishes; some copies list the same statements in a different order, so go by the wording.
+
+<RosenbergStatements />
+
+## Points for each answer
+
+| Answer | Positively worded statement | Negatively worded statement |
+| --- | --- | --- |
+| Strongly agree | 3 | 0 |
+| Agree | 2 | 1 |
+| Disagree | 1 | 2 |
+| Strongly disagree | 0 | 3 |
+
+That is the 0 to 3 convention, the one the University of Maryland's scoring instructions give. For the 1 to 4 convention, add 1 to every number.
+
+## A worked example
+
+One made-up set of answers, scored by the same code the site's self-esteem test uses.
+
+<RosenbergWorkedExample />
+
+## Which scoring this site uses
+
+The [self-esteem test](/tests/self-esteem/) scores each statement 1 to 4, so its totals run from 10 to 40. To compare a score from this site with one on the 0 to 30 convention, subtract 10. To go the other way, add 10. Both conventions are in use in published research, so check which one a source uses before comparing numbers.
+
+## What the total means
+
+A higher total means higher self-esteem, and that is as far as the scale itself goes. The University of Maryland says there are no discrete cut-off points for high and low self-esteem and suggests looking for published research on people similar to the ones you are scoring.
+
+The largest reference point is Schmitt and Allik (2005), who gave the scale to 16,998 people in 53 nations in 28 languages. Average scores in every nation sat above the midpoint of the scale, so a total at the midpoint, 15 out of 30, is lower than most people's rather than average. They also found that people were less likely to agree with the negatively worded statements than with the positively worded ones.
+
+Some websites describe 15 to 25 out of 30 as a normal range and lower scores as low. Those bands are not part of Rosenberg's scale and have not been validated as cut-offs.
+
+For what a total says about you, and what it does not, see [what a Rosenberg self-esteem score means](/guides/what-a-rosenberg-score-means/).
+
+## Common mistakes
+
+- **Forgetting the reverse scoring.** Adding up the answers as given counts agreement with *I certainly feel useless at times* as high self-esteem. The worked example above shows how far that moves the total.
+- **Using a five-point answer scale.** Adding a neither agree nor disagree option changes the range of totals, so the result cannot be compared with scores from the four-point version or with published averages.
+- **Reading too much into a total.** The scale is a research measure of how people see themselves, and a total is not a diagnosis. A low score describes an attitude at the time, not a condition.
+
+## Using it in coursework or research
+
+The scale is in the public domain: the University of Maryland says it may be used without charge and without notifying the department, including in translation or adapted, with the usual scholarly credit. Cite Rosenberg (1965). The [page for students, teachers and researchers](/for-teachers-and-researchers/) has the Rosenberg key alongside every other instrument on the site, with its licence.

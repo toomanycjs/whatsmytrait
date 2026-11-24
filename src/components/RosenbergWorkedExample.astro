@@ -1,0 +1,37 @@
+---
+// A worked example for the Rosenberg scoring guide: one made-up set of ten
+// answers, scored at build time by the same score() and itemValue() the
+// self-esteem test uses, so every number on the page comes from the code.
+// itemValue gives 1 to 4 per statement; the 0 to 3 column is that minus 1.
+import { itemValue, loadInstrument, score, type Responses } from '@site/instruments';
+import data from '../../packages/instruments/data/rosenberg.json';
+
+const rosenberg = loadInstrument(data);
+const labels = rosenberg.response.labels;
+// Responses count from the first option on the form, which is Strongly agree.
+const answers: Responses = { 1: 2, 2: 1, 3: 4, 4: 2, 5: 2, 6: 2, 7: 2, 8: 3, 9: 3, 10: 4 };
+
+const rows = rosenberg.items.map((it) => {
+	const value = itemValue(rosenberg, it, answers[it.n]);
+	return { n: it.n, text: it.text, answer: labels[answers[it.n] - 1], reversed: it.key === -1, zero: value - 1, one: value };
+});
+const total = score(rosenberg, answers).scales.SE.raw;
+const totalZero = total - rosenberg.items.length;
+// The same answers added up without reversing anything, the commonest mistake.
+const unreversed = rosenberg.items.reduce((sum, it) => sum + (rosenberg.response.points - answers[it.n]), 0);
+const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+---
+
+<div class="table-scroll"><table>
+	<thead><tr><th>No.</th><th>Answer</th><th>Reversed?</th><th>Points, 0 to 3</th><th>Points, 1 to 4</th></tr></thead>
+	<tbody>
+		{rows.map((r) => (
+			<tr><td>{r.n}</td><td>{r.answer}</td><td>{r.reversed ? 'Yes' : 'No'}</td><td>{r.zero}</td><td>{r.one}</td></tr>
+		))}
+		<tr><th scope="row" colspan="3">Total</th><td>{totalZero}</td><td>{total}</td></tr>
+	</tbody>
+</table></div>
+
+<p>Take statement 5, <em>{rows[4].text}</em> This person answered {lower(rows[4].answer)}. Because the statement is negatively worded, agreeing counts against self-esteem, so it scores {rows[4].zero} rather than {rosenberg.response.points - 1 - rows[4].zero}. Adding the ten scores gives {totalZero} out of 30, or {total} out of 40 on the 1 to 4 convention: the two totals always differ by exactly 10.</p>
+
+<p>Added up without reversing the five negatively worded statements, the same answers would give {unreversed} out of 30, a different and meaningless number.</p>

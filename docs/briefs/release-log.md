@@ -89,3 +89,19 @@ Added: /guides/big-five-facets-list/ (MDX: one table per trait built from the tr
 Changed: the teachers page is renamed "For students, teachers and researchers" (same URL, new footer label) and links to the guide; each of the five trait pages gains a sentence under its facet list; /traits/, /tests/big-five-aspects/ and /guides/the-six-facets-of-extraversion/ link to it.
 
 Searches targeted: big five facets list, 30 facets of the big five, modesty is a facet of, facets of conscientiousness, facets of neuroticism, NEO facets alternative names, big five aspects vs facets.
+
+## 24 November 2026: content release 4, Does birth order shape personality?
+
+Added: /guides/birth-order-and-personality/ (Rohrer, Egloff and Schmukle, 2015 and 2017; draft from the owner's Claude Doc, figures checked against the PNAS abstract, the Psychological Science abstract, the Mainz press release and the APS Observer summary). One wording change: Schmukle called the absence of personality effects "the real news" of the study, so the guide says that rather than "main result". The draft's star signs link waits in `pending-links.md`; Did coal mining shape personality? stands in.
+
+Changed: /guides/can-personality-change/ gains a sentence in "What drives it" linking to the guide; /traits/intellect/ gains a sentence on the older-sibling edge in self-rated intellect.
+
+Searches targeted: birth order personality, does birth order affect personality, firstborn personality traits, middle child syndrome, birth order myth, oldest child personality study.
+
+## 24 November 2026: content release 5, How to score the Rosenberg Self-Esteem Scale
+
+Added: /guides/rosenberg-scale-scoring/ (MDX: the ten statements and their direction read from the instrument file; the worked example scored at build time by the test's own score() and itemValue(); a visible FAQ with FAQPage schema). Item numbers follow the University of Maryland form, where 3, 5, 8, 9 and 10 are reversed, not the 2, 5, 6, 8, 9 order the brief assumed; the guide says other copies use a different order. Checked: the scoring rules, the public domain notice and "no discrete cut-off points" on the University of Maryland pages; 16,998 people, 53 nations, 28 languages and every nation above the midpoint in the Schmitt and Allik abstract; the negative-wording bias in the APA Monitor summary. Left out: the cross-national mean of 30.85 (SD 4.82), which no source reachable from here confirms.
+
+Changed: /guides/what-a-rosenberg-score-means/ gains a sentence under the lead linking to the guide (its title stays about meaning); /tests/self-esteem/ gains a sentence linking to it; /for-teachers-and-researchers/ links to it under "Using the instruments".
+
+Searches targeted: rosenberg self esteem scale scoring, rosenberg self esteem scale scoring interpretation, how to score rosenberg self esteem scale, rosenberg reverse scored items, rosenberg self esteem scale normal range, rosenberg self esteem scale 0-30.

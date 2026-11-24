@@ -6,3 +6,4 @@ Links a published article wants to make to a page that is not live yet. Add each
 |---|---|---|---|
 | /guides/dog-people-vs-cat-people/ | /guides/what-personality-predicts/ | Related links (the draft's Read next) | 8 |
 | /guides/dog-people-vs-cat-people/ | /guides/star-signs-and-personality/ | Related links (the draft's Read next) | 7 |
+| /guides/birth-order-and-personality/ | /guides/star-signs-and-personality/ | Related links (the draft's Read next; Did coal mining shape personality? stands in) | 7 |

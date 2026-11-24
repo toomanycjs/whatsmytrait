@@ -3,6 +3,7 @@ title: "What a Rosenberg self-esteem score means"
 description: "A Rosenberg score is the sum of ten statements about how you see yourself as a whole, from 10 to 40 on this site, and it measures global self-esteem rather than confidence in any skill."
 question: "What does a Rosenberg self-esteem score mean?"
 pubDate: 2026-11-03
+updatedDate: 2026-11-24
 test:
   href: /tests/self-esteem/
   label: Take the self-esteem test
@@ -26,6 +27,8 @@ sources:
 ---
 
 A Rosenberg score is the sum of your answers to ten statements about how you see yourself as a whole, scored from 10 to 40 on this site, with a higher score meaning higher self-esteem. It measures global self-esteem, the general sense that you are a person of worth.
+
+To work out a score by hand, with the reversed statements and a worked example, see [how to score the Rosenberg Self-Esteem Scale](/guides/rosenberg-scale-scoring/).
 
 ## How the scale is built
 

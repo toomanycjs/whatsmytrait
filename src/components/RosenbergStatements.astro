@@ -1,0 +1,18 @@
+---
+// The ten Rosenberg statements for the scoring guide, read from the
+// instrument file the test uses, so the wording, the order and which
+// statements are reversed cannot drift from the test.
+import { loadInstrument } from '@site/instruments';
+import data from '../../packages/instruments/data/rosenberg.json';
+
+const rosenberg = loadInstrument(data);
+---
+
+<div class="table-scroll"><table>
+	<thead><tr><th>No.</th><th>Statement</th><th>Worded</th><th>Scored</th></tr></thead>
+	<tbody>
+		{rosenberg.items.map((it) => (
+			<tr><td>{it.n}</td><td>{it.text}</td><td>{it.key === 1 ? 'Positively' : 'Negatively'}</td><td>{it.key === 1 ? 'As answered' : 'Reversed'}</td></tr>
+		))}
+	</tbody>
+</table></div>

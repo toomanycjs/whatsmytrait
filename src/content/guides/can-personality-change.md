@@ -3,6 +3,7 @@ title: "Can personality change? What the longitudinal evidence says"
 description: "Yes, slowly and on average in a predictable direction: people become more agreeable, conscientious and emotionally stable through adulthood, and most of the change is gradual."
 question: "Can personality change?"
 pubDate: 2026-11-03
+updatedDate: 2026-11-24
 test:
   href: /tests/big-five/
   label: Take the Big Five test
@@ -32,7 +33,7 @@ Two kinds of change are worth separating. Mean-level change is the whole group m
 
 ## What drives it
 
-The evidence points to ordinary adult life: taking on work, relationships and responsibilities is associated with the rises in conscientiousness and emotional stability, and the changes are larger in people whose lives change more. Deliberate attempts to change a trait show small effects in the studies that have tried them, concentrated in the traits people most want to change.
+The evidence points to ordinary adult life: taking on work, relationships and responsibilities is associated with the rises in conscientiousness and emotional stability, and the changes are larger in people whose lives change more. Deliberate attempts to change a trait show small effects in the studies that have tried them, concentrated in the traits people most want to change. One thing that seems to play almost no part is birth order: [the largest studies of birth order](/guides/birth-order-and-personality/) found no meaningful difference in adult personality between firstborns and later-borns.
 
 ## What it means for your results
 

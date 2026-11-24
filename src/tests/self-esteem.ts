@@ -22,6 +22,7 @@ export const selfEsteem: TestContent = {
 		},
 	},
 	testRetest: 'The University of Maryland page reports test-retest correlations of .82 to .88 and coefficient alpha of .77 to .88 across samples, citing Blascovich and Tomaka (1993) and Rosenberg (1986). No single figure is published for the scale as a whole, so none is stored in the instrument file.',
+	seeAlso: [{ before: 'To score the scale by hand, with the five reversed statements and a worked example, see ', label: 'how to score the Rosenberg Self-Esteem Scale', href: '/guides/rosenberg-scale-scoring/', after: '.' }],
 	related: [
 		{ href: '/tests/big-five/', title: 'The Big Five, with the facets', note: 'Self-esteem relates most to neuroticism and extraversion.' },
 		{ href: '/traits/neuroticism/', title: 'Neuroticism explained', note: 'The trait most closely tied to self-esteem.' },
