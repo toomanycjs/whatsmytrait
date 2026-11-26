@@ -105,3 +105,17 @@ Added: /guides/rosenberg-scale-scoring/ (MDX: the ten statements and their direc
 Changed: /guides/what-a-rosenberg-score-means/ gains a sentence under the lead linking to the guide (its title stays about meaning); /tests/self-esteem/ gains a sentence linking to it; /for-teachers-and-researchers/ links to it under "Using the instruments".
 
 Searches targeted: rosenberg self esteem scale scoring, rosenberg self esteem scale scoring interpretation, how to score rosenberg self esteem scale, rosenberg reverse scored items, rosenberg self esteem scale normal range, rosenberg self esteem scale 0-30.
+
+## 26 November 2026: content release 6, Self-esteem, self-efficacy and self-confidence
+
+Changed: /guides/self-esteem-vs-confidence/ expanded in place (same URL) to cover self-efficacy: new title tag and H1 from the brief, a table of the three ideas with example statements quoted from the Rosenberg and IPIP-NEO instrument files, Bandura's four sources, the core self-evaluations overlap, and a visible FAQ with FAQPage schema. The brief's corrected correlations from Judge, Van Vianen and De Pater (2004), 0.85 and 0.64, are left out: the paper is closed and no copy reachable from here shows its table. The guide's "how she values herself" is now "how that person values themselves". Sentences linking to it added on /traits/self-efficacy/ and /guides/what-a-rosenberg-score-means/.
+
+Searches targeted: difference between self efficacy and self esteem, self esteem vs self efficacy, differentiate between self esteem and self confidence, self confidence vs self esteem, what is self efficacy.
+
+## 26 November 2026: content release 7, Do star signs predict personality?
+
+Added: /guides/star-signs-and-personality/ (Hartmann, Reuter and Nyborg, 2006, checked against the abstract and the Irish Examiner report; Voas, 2007, checked against Carlos Orsi's account in Live Science, 2026). Title tag shortened to 53 characters (the draft's was 60); the H1 keeps the question. Two edits for accuracy: the census error was one partner entering their own birthday for the other, and the astrologers' reply is attributed to Russell Grant, the one astrologer the report quotes. The draft's What does your personality predict? link waits in `pending-links.md`.
+
+Changed: /guides/are-personality-tests-accurate/ and /compare/is-16personalities-accurate/ (where it discusses descriptions most people recognise themselves in) each gain a sentence linking to the guide; /guides/dog-people-vs-cat-people/ and /guides/birth-order-and-personality/ now carry it in their related links, clearing those pending links.
+
+Searches targeted: do star signs predict personality, star signs personality study, astrology personality research, zodiac sign personality science, are star signs real, star sign compatibility study.

@@ -3,6 +3,7 @@ title: "Does birth order shape personality? What big studies found"
 description: "Studies of more than 20,000 adults found birth order makes no meaningful difference to personality. The one consistent finding is small: older siblings rate their intellect a little higher."
 question: "Does birth order shape personality?"
 pubDate: 2026-11-24
+updatedDate: 2026-11-26
 test:
   href: /tests/big-five/short/
   label: Take the Big Five in five minutes
@@ -10,9 +11,9 @@ related:
   - href: /guides/can-personality-change/
     title: Can personality change?
     note: What does shape personality through adulthood.
-  - href: /guides/coal-mining-and-personality/
-    title: Did coal mining shape personality?
-    note: A large study of where people grow up, not where they come in the family.
+  - href: /guides/star-signs-and-personality/
+    title: Do star signs predict personality?
+    note: Another popular belief about personality, tested on more than 15,000 people.
   - href: /guides/what-a-percentile-means/
     title: What does a percentile mean?
     note: How to read where you fall on each trait.

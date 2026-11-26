@@ -3,7 +3,7 @@ title: "Is 16Personalities accurate? A plain verdict"
 description: "Partly. 16Personalities measures five continuous traits much like the Big Five, then reports them as one of sixteen four-letter types, which throws away the measurement and makes the result unstable for anyone near the middle."
 question: "Is 16Personalities accurate?"
 pubDate: 2026-11-03
-updatedDate: 2026-11-10
+updatedDate: 2026-11-26
 test:
   href: /tests/big-five/
   label: Take the Big Five test
@@ -30,7 +30,7 @@ The site's own documentation describes five scales that map onto extraversion, o
 
 ## What it does not
 
-A type is a cut. Someone at the 48th percentile of extraversion and someone at the 52nd get different first letters and different type descriptions, though they are nearly identical. On retest, anyone near a midpoint can flip, which is the instability Pittenger (2005) documents for the original indicator and which applies to any type scheme built on continuous scores. The descriptions are flattering and general enough that most people recognise themselves in several of them, a well-known effect that makes a result feel accurate without being informative. And unlike the tests on this site, the quiz publishes no comparison sample, no reliability per scale and no items, so none of it can be checked.
+A type is a cut. Someone at the 48th percentile of extraversion and someone at the 52nd get different first letters and different type descriptions, though they are nearly identical. On retest, anyone near a midpoint can flip, which is the instability Pittenger (2005) documents for the original indicator and which applies to any type scheme built on continuous scores. The descriptions are flattering and general enough that most people recognise themselves in several of them, a well-known effect that makes a result feel accurate without being informative. Horoscopes rely on the same effect, which is why [star signs can feel accurate](/guides/star-signs-and-personality/) though they predict nothing about personality. And unlike the tests on this site, the quiz publishes no comparison sample, no reliability per scale and no items, so none of it can be checked.
 
 ## Side by side
 

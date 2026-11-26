@@ -3,6 +3,7 @@ title: "Are personality tests accurate? The evidence"
 description: "Good ones are, within limits: Big Five scales are reliable over months, predict real outcomes with small to moderate effects, and measure how you see yourself, which you can fake."
 question: "Are personality tests accurate?"
 pubDate: 2026-11-03
+updatedDate: 2026-11-26
 test:
   href: /tests/big-five/
   label: Take the Big Five test
@@ -40,4 +41,4 @@ Any self-report can be faked, and people asked to answer as a job applicant woul
 
 ## What it means for your results
 
-Trust a Big Five result as a fair reading of how you see yourself, precise to within a few points and a few percentile ranks. Trust a two-item scale less. Trust any test less when you answered as you would like to be, and not at all when it sorts you into a type.
+Trust a Big Five result as a fair reading of how you see yourself, precise to within a few points and a few percentile ranks. Trust a two-item scale less. Trust any test less when you answered as you would like to be, and not at all when it sorts you into a type. A star sign tells you less still: [a study of more than 15,000 people](/guides/star-signs-and-personality/) found date of birth unrelated to personality.

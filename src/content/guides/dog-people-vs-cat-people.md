@@ -3,6 +3,7 @@ title: "Dog people vs cat people: a personality difference?"
 description: "In a study of 4,565 people, dog people were more outgoing, agreeable and organised, and cat people more open and more prone to worry. The differences are real but modest."
 question: "Dog people vs cat people: is there a personality difference?"
 pubDate: 2026-11-12
+updatedDate: 2026-11-26
 test:
   href: /tests/big-five/short/
   label: Take the Big Five in five minutes
@@ -13,9 +14,9 @@ related:
   - href: /guides/britain-personality-map/
     title: Where in Britain are people most open, friendly and calm?
     note: Another large study of personality differences between groups.
-  - href: /guides/what-the-big-five-measures/
-    title: What the Big Five measures
-    note: The five traits in plain words.
+  - href: /guides/star-signs-and-personality/
+    title: Do star signs predict personality?
+    note: A group difference that large studies did not find.
 sources:
   - reference: "Gosling, S. D., Sandy, C. J., & Potter, J. (2010). Personalities of self-identified \"dog people\" and \"cat people\". Anthrozoös, 23(3), 213-222."
     doi: 10.2752/175303710X12750451258850
