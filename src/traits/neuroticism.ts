@@ -17,6 +17,8 @@ export const neuroticism: TraitContent = {
 	],
 	high: 'People high on neuroticism say they worry about things, get irritated easily, often feel blue, find it difficult to approach others, go on binges and panic easily. In daily life that shows as careful planning for what might go wrong, sensitivity to criticism, moods that others can read, and a slow recovery after a bad day.',
 	low: 'People low on neuroticism say they are not easily annoyed, feel comfortable with themselves, are not bothered by difficult social situations, resist temptations easily and remain calm under pressure. In daily life that shows as being the steady one in a crisis, not dwelling on what went wrong, and sleeping soundly.',
+	highLink: { before: 'The high end has a guide of its own: ', label: 'high neuroticism, what it means, signs and examples', href: '/guides/high-neuroticism-meaning/', after: '.' },
+	lowLink: { before: 'The low end has a guide of its own: ', label: 'low neuroticism, what it means, signs and examples', href: '/guides/low-neuroticism-meaning/', after: '.' },
 	facets: [
 		{ name: 'Worry', line: 'how readily worry and apprehension arise.', href: '/traits/worry/' },
 		{ name: 'Anger', line: 'how readily irritation and temper arise.', href: '/traits/anger/' },

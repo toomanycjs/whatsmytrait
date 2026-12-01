@@ -5,6 +5,7 @@ import { CITE } from './citations';
 export const FACETS_E: FacetSpec[] = [
 	{
 		id: 'E1', name: 'Friendliness', domain: 'E',
+		description: 'Friendliness is the facet of extraversion about warmth towards people. What each personality test statement means, and what high and low scores look like in daily life.',
 		summary: 'The first facet of extraversion is warmth and ease with other people: making friends easily, feeling comfortable around people, and letting them close rather than keeping them at a distance. It is the facet of extraversion that overlaps most with agreeableness, and the one people usually mean when they call someone friendly.',
 		notMean: [
 			'A low score is not dislike of people, and it is not rudeness. Low scorers are often loyal to a few and courteous to everyone; they do not move towards strangers, and they take longer to let anyone in.',
@@ -90,6 +91,7 @@ export const FACETS_E: FacetSpec[] = [
 	},
 	{
 		id: 'E5', name: 'Excitement-seeking', domain: 'E',
+		seeAlso: [{ before: 'Three kinds of thrill-seeking, dangerous, impulsive and calculated, are scored separately by the ', label: 'risk taker test', href: '/tests/risk-taker/', after: '.' }],
 		summary: 'The fifth facet of extraversion is appetite for thrills and risk: loving excitement, seeking adventure, and enjoying the feeling of being a little reckless. It overlaps with what other models call sensation seeking, and it is the facet of extraversion least related to liking people.',
 		notMean: [
 			'A high score is not irresponsibility. Many high scorers are careful in the things that matter to them and take their risks on purpose, in sport, travel or work; the facet measures the appetite, and cautiousness, a facet of conscientiousness, measures the brakes.',

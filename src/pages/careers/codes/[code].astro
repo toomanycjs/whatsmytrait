@@ -1,0 +1,106 @@
+---
+// A job list for one Holland code: the six first letters and the twelve
+// commonest two-letter codes. Every UK job mapped from an O*NET occupation
+// whose code starts with the page's letters, grouped by the next letter, with
+// the O*NET occupations it was mapped from. Data and method: src/careers/code-lists.ts.
+import Page from '../../../layouts/Page.astro';
+import PageMeta from '../../../components/PageMeta.astro';
+import { CODE_LIST_PAGES, ONET_ONLINE_CREDIT, PAIRS, codePath, hasPage, spell, type CodeListPage } from '../../../careers/code-lists';
+import { HOLLAND_CODES } from '../../../careers/codes';
+import { NCS } from '../../../careers/content';
+import { CAREER_TYPES } from '../../../careers/registry';
+
+export function getStaticPaths() {
+	return CODE_LIST_PAGES.map((p) => ({ params: { code: p.code.toLowerCase() }, props: { p } }));
+}
+
+const { p } = Astro.props as { p: CodeListPage };
+const type = CAREER_TYPES.find((t) => t.code === p.code[0])!;
+const second = p.code.length === 2 ? CAREER_TYPES.find((t) => t.code === p.code[1])! : undefined;
+const twenty = new Map(HOLLAND_CODES.map((c) => [c.code, c.line]));
+const isLetter = p.code.length === 1;
+const groupWord = isLetter ? 'second' : 'third';
+const reverse = !isLetter && hasPage(p.code[1] + p.code[0]) ? p.code[1] + p.code[0] : undefined;
+// Other pages to read next: for a letter, its pairs; for a pair, its letter, the reverse pair and the other pairs starting with the same letter.
+const related = isLetter
+	? PAIRS.filter((x) => x.code[0] === p.code)
+	: PAIRS.filter((x) => x.code !== p.code && (x.code[0] === p.code[0] || x.code === p.code[1] + p.code[0]));
+---
+
+<Page title={p.title} description={p.description} breadcrumb={p.breadcrumb}>
+	<section class="page-head">
+		<div class="wrap row">
+			<div class="aside"><p class="section-name"><a href="/careers/codes/">Holland codes</a></p><PageMeta path={p.path} /></div>
+			<div class="main">
+				<h1>{p.h1}</h1>
+				<p class="subtitle">{p.subtitle}</p>
+				{isLetter ? (
+					<p>O*NET gives each of its 923 occupations an interest code of one to three letters, highest first. Of those, {p.total} have {type.name.toLowerCase()} as the first letter, and {p.mapped} of them match a UK job profile from the National Careers Service. They are listed below as {p.ukJobs} UK jobs, grouped by the {groupWord} letter of the code.</p>
+				) : (
+					<p>O*NET gives each of its 923 occupations an interest code of one to three letters, highest first. Of those, {p.total} have a code starting {p.code} ({type.name.toLowerCase()} first, then {second!.name.toLowerCase()}), and {p.mapped} of them match a UK job profile from the National Careers Service. They are listed below as {p.ukJobs} UK jobs, grouped by the {groupWord} letter of the code.</p>
+				)}
+				{isLetter ? (
+					<p>The <a href={type.path}>{type.name.toLowerCase()} type page</a> says what the type describes and picks twenty jobs. This page lists every match. Each job links to its National Careers Service profile, with pay, hours and routes in.</p>
+				) : (
+					<p>If your code is {p.code} and a third letter, start with that group. The first letter says most about the work, and the order of the second and third matters less than the letters themselves, so the full <a href={codePath(p.code[0])}>{type.name.toLowerCase()} jobs</a> list{reverse ? <Fragment> and the <a href={codePath(reverse)}>{reverse} jobs</a> list are</Fragment> : ' is'} worth reading too.</p>
+				)}
+				<div class="actions"><a class="btn" href="/tests/career-interests/">Take the interests test</a></div>
+				<p class="under-button">No sign-up, scored on your device, nothing stored online.</p>
+			</div>
+		</div>
+	</section>
+
+	{p.groups.map((g) => (
+		<section class="section" id={g.code.toLowerCase()}>
+			<div class="wrap row">
+				<div class="aside">
+					<h2>{g.code === p.code ? `${g.code} only` : g.code}</h2>
+					<p class="quiet">{spell(g.code)}</p>
+					{isLetter && g.code !== p.code && hasPage(g.code) && <p><a href={codePath(g.code)}>All {g.code} jobs by third letter</a></p>}
+				</div>
+				<div class="main wide">
+					{twenty.has(g.code) && <p>{g.code}: {twenty.get(g.code)}</p>}
+					{g.code === p.code && <p>{isLetter ? `Occupations whose code is the single letter ${p.code}.` : `Occupations whose code is just ${p.code}, with no third letter.`}</p>}
+					{g.rows.length > 0 && (
+						<div class="table-scroll"><table class="jobs">
+							<thead><tr><th>UK job title</th><th>Mapped from the O*NET occupation</th></tr></thead>
+							<tbody>
+								{g.rows.map((r) => (
+									<tr>
+										<td><a href={`${NCS}${r.ncs}`} rel="noopener">{r.title}</a></td>
+										<td class="quiet">{r.from.map((o) => (isLetter && o.code !== g.code ? `${o.title} (${o.code})` : o.title)).join('; ')}</td>
+									</tr>
+								))}
+							</tbody>
+						</table></div>
+					)}
+					{g.unmapped > 0 && <p class="quiet small">{g.rows.length > 0 ? 'Also in this group' : 'In this group'}: {g.unmapped} O*NET {g.unmapped === 1 ? 'occupation' : 'occupations'} with no matching UK job profile, listed on <a href={p.onetBrowse} rel="noopener">O*NET OnLine</a>.</p>}
+				</div>
+			</div>
+		</section>
+	))}
+
+	<section class="section">
+		<div class="wrap row">
+			<div class="aside"><h2>More job lists</h2></div>
+			<div class="main">
+				<ul>
+					{!isLetter && <li><a href={codePath(p.code[0])}>{type.name} jobs by Holland code</a><span class="quiet"> Every code starting {p.code[0]}.</span></li>}
+					{related.map((x) => <li><a href={codePath(x.code)}>{x.code} jobs</a><span class="quiet"> {x.line}.</span></li>)}
+					<li><a href="/careers/codes/">Twenty Holland codes and UK jobs</a><span class="quiet"> The commonest three-letter codes and every job list.</span></li>
+					<li><a href={type.path}>{type.name}</a><span class="quiet"> What the type is and the activities it describes.</span></li>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="section sources" data-sources-box>
+		<div class="wrap row">
+			<div class="aside"><h2>Sources and licence</h2></div>
+			<div class="main">
+				<p>Interest codes from Holland's RIASEC model as used by O*NET. Every occupation and its code is from O*NET OnLine's <a href="https://www.onetonline.org/explore/interests/" rel="noopener">browse by interests</a> pages, read on 30 November 2026: 923 occupations, of which 490 carry a three-letter code, 413 a two-letter code and 20 a single letter. The counts describe O*NET's occupation list, not how common each code is among people. UK job titles are mapped by hand from those occupations to the National Careers Service (Department for Education) job profiles, only where a profile describes the same work or its UK form; occupations with no matching profile are counted but not listed. Every profile address was checked against the service's own sitemap on 30 November 2026.</p>
+				<p data-licence-line>{ONET_ONLINE_CREDIT.before} <a href="https://www.onetonline.org/" rel="noopener">O*NET OnLine</a> {ONET_ONLINE_CREDIT.after} <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a> {ONET_ONLINE_CREDIT.end}</p>
+			</div>
+		</div>
+	</section>
+</Page>

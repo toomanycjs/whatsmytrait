@@ -1,8 +1,9 @@
 ---
-title: "What a low agreeableness score does and does not mean"
+title: "Low agreeableness: what it means, signs and examples"
 description: "A low agreeableness score means you give less weight to other people's feelings when deciding what to say or do. It does not mean you are unkind, and it is not disagreeable in the everyday sense."
-question: "What does a low agreeableness score mean?"
+question: "What does low agreeableness mean?"
 pubDate: 2026-11-03
+updatedDate: 2026-11-30
 test:
   href: /tests/big-five/
   label: Take the Big Five test
@@ -28,6 +29,18 @@ strip:
 ---
 
 A low agreeableness score means you give less weight to other people's feelings and interests when deciding what to say or do: you are more sceptical of motives, more comfortable with disagreement and more concerned with being right than with being liked. It does not mean you are unkind, and it is not what disagreeable means in conversation.
+
+## Signs in daily life
+
+People low on agreeableness describe themselves in the test statements as distrusting people, indifferent to others' feelings, liking a good fight, thinking highly of themselves and using others for their own ends. In everyday life that tends to show as:
+
+- blunt feedback, given without much softening;
+- hard negotiation, and comfort with walking away;
+- scepticism about motives, and checking the small print;
+- no fear of an argument, and holding a grudge after one;
+- a small number of relationships that run deep, rather than a wide circle.
+
+Two examples. A manager low on agreeableness tells a colleague the report is not good enough and says why, where a more agreeable manager would start with what went well. A friend low on agreeableness is the one who says the plan will not work, and is often right. Neither is unkind; both put the point ahead of the feeling.
 
 ## What it does not mean
 

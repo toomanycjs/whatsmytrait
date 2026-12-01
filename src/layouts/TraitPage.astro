@@ -9,6 +9,9 @@ import PageMeta from '../components/PageMeta.astro';
 import { stripLinkText } from '../lib/strip-links';
 import RelatedGuides from '../components/RelatedGuides.astro';
 import type { TraitContent } from '../traits/content';
+import { articleNode } from '../lib/schema';
+import { datesFor } from '../lib/lastmod.mjs';
+import { SITE_URL } from '../consts';
 
 interface Props {
 	content: TraitContent;
@@ -41,10 +44,24 @@ const clientData = {
 	norms: Object.fromEntries(Object.entries(loaded).map(([id, l]) => [id, l.norms])),
 };
 const clientJson = JSON.stringify(clientData).replace(/</g, '\\u003c');
+const lowerName = content.name.toLowerCase();
+const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const count = (n: number) => WORDS[n] ?? String(n);
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const anchor = (text: string) => 'statement-' + text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** What agreeing and disagreeing with a statement point to. */
+const direction = (reversed: boolean) => reversed
+	? `Agreeing points to a lower ${lowerName} score; disagreeing points to a higher one.`
+	: `Agreeing points to a higher ${lowerName} score; disagreeing points to a lower one.`;
+// Trait pages are articles with real dates: an Article node beside the breadcrumb.
+const dates = datesFor(content.path) as { published: string; updated: string } | undefined;
+const article = dates
+	? articleNode({ title: content.title, description: content.description, pubDate: new Date(dates.published), modified: new Date(dates.updated), url: new URL(content.path, SITE_URL).href, image: new URL(`/og/${content.path.replace(/^\/|\/$/g, '')}.png`, SITE_URL).href })
+	: null;
 const citations = content.predicts.map((p) => p.cite).filter((c, i, all) => all.findIndex((x) => x.label === c.label) === i);
 ---
 
-<Page title={content.title} description={content.description} breadcrumb={content.breadcrumb}>
+<Page title={content.title} description={content.description} breadcrumb={content.breadcrumb} schema={article ? [article] : []} ogType="article">
 	<section class="page-head">
 		<div class="wrap row">
 			<div class="aside"><p class="section-name"><a href="/traits/">Traits</a></p><PageMeta path={content.path} /></div>
@@ -72,19 +89,35 @@ const citations = content.predicts.map((p) => p.cite).filter((c, i, all) => all.
 			<div class="main">
 				<p><strong>High.</strong> {content.high}</p>
 				<p><strong>Low.</strong> {content.low}</p>
+				{content.highLink && <p>{content.highLink.before}<a href={content.highLink.href}>{content.highLink.label}</a>{content.highLink.after}</p>}
+				{content.lowLink && <p>{content.lowLink.before}<a href={content.lowLink.href}>{content.lowLink.label}</a>{content.lowLink.after}</p>}
 			</div>
 		</div>
 	</section>
 
 	{content.items && content.items.length > 0 && (
-		<section class="section">
+		<section class="section" id="statements">
 			<div class="wrap row">
-				<div class="aside"><h2>The {content.items.length === 4 ? 'four' : content.items.length} statements</h2></div>
-				<div class="main">
-					<p>The score is the sum of these statements, each rated from very inaccurate to very accurate as a description of yourself. After each is a plain line on what it is getting at. Where a statement runs the other way, agreeing with it lowers the score.</p>
-					<ul>
-						{content.items.map((it) => <li><em>{it.text}</em>: {it.line}{it.reversed && <span class="quiet"> Agreeing lowers the score.</span>}</li>)}
-					</ul>
+				<div class="aside"><h2>Statements you may have seen</h2></div>
+				<div class="main statement-list">
+					<p>The Big Five test here scores {lowerName} with {count(content.items.length)} statements from the IPIP-NEO-120, each rated from very inaccurate to very accurate as a description of yourself.{content.moreItems?.length ? ` The longer IPIP-NEO-300, used by other sites, has ${count(content.items.length + content.moreItems.length)}. Both are public domain, so the same wording turns up in many tests.` : ''} Some statements run the other way: agreeing with them lowers the score.</p>
+					{content.items.map((it) => (
+						<Fragment>
+							<h3 id={anchor(it.text)}>{it.text}</h3>
+							<p>What it is getting at: {it.line} {direction(it.reversed)}</p>
+						</Fragment>
+					))}
+					{content.moreItems && content.moreItems.length > 0 && (
+						<Fragment>
+							<p class="statements-group">{cap(count(content.moreItems.length))} more from the IPIP-NEO-300</p>
+							{content.moreItems.map((it) => (
+								<Fragment>
+									<h3 id={anchor(it.text)}>{it.text}</h3>
+									<p>{direction(it.reversed)}</p>
+								</Fragment>
+							))}
+						</Fragment>
+					)}
 				</div>
 			</div>
 		</section>

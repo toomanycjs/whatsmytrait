@@ -31,6 +31,17 @@ export interface SingleTraitSpec {
 	related?: { href: string; title: string; note?: string }[];
 }
 
+/**
+ * The test's trait link goes to the parent trait or a guide, not to a page
+ * about the scale itself, so its text names the destination: "Extraversion
+ * explained" and guide questions as they are, a bare trait name as "More
+ * about <trait>".
+ */
+function traitLinkText(traitTitle: string): string {
+	if (/explained$|\?$/.test(traitTitle)) return traitTitle;
+	return `More about ${traitTitle.toLowerCase()}`;
+}
+
 export function singleTrait(spec: SingleTraitSpec): TestContent {
 	return {
 		instrument: spec.instrument,
@@ -41,7 +52,7 @@ export function singleTrait(spec: SingleTraitSpec): TestContent {
 		subtitle: spec.subtitle,
 		minutes: spec.minutes,
 		breadcrumb: spec.breadcrumb,
-		scales: { T: { ...spec.scale, traitPath: spec.traitPath } },
+		scales: { T: { ...spec.scale, traitPath: spec.traitPath, traitLink: traitLinkText(spec.traitTitle) } },
 		statements: spec.statements,
 		seeAlso: spec.seeAlso,
 		testRetest: spec.testRetest,

@@ -6,7 +6,7 @@ import ipip120 from '@site/instruments/data/ipip-neo-120.json';
 import ipip120Norms from '@site/instruments/data/norms/ipip-neo-120.json';
 import Page from '../layouts/Page.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import { ALL_TESTS } from '../tests/catalogue';
+import { ALL_TESTS, TEST_GROUPS } from '../tests/catalogue';
 
 const featured = ALL_TESTS.slice(0, 3);
 
@@ -21,7 +21,7 @@ const sampleStrip = strip({ name: 'Extraversion', min, max, raw: sampleRaw, size
 const sampleN = norms.groups.all.n.toLocaleString('en-GB');
 ---
 
-<Page title={`${SITE_TITLE}: free personality tests on your device`} description={SITE_DESCRIPTION}>
+<Page title={`${SITE_TITLE} (WhatsMyTrait): free personality tests`} description={SITE_DESCRIPTION}>
 	<section class="page-head">
 		<div class="wrap row">
 			<div class="aside"><p class="section-name">Free, open, scored on your device</p></div>
@@ -47,6 +47,27 @@ const sampleN = norms.groups.all.n.toLocaleString('en-GB');
 					))}
 				</ul>
 				<p><a href="/tests/">All tests</a></p>
+			</div>
+		</div>
+	</section>
+
+	<section class="section">
+		<div class="wrap row">
+			<div class="aside"><h2>Tests by topic</h2></div>
+			<div class="main topics">
+				{TEST_GROUPS.map((g) => (
+					<Fragment>
+						<h3>{g.name}</h3>
+						<ul class="topic-list">{g.tests.map((t) => <li><a href={t.href}>{t.title}</a></li>)}</ul>
+					</Fragment>
+				))}
+				<h3>Traits and careers</h3>
+				<ul class="topic-list">
+					<li><a href="/traits/">The Big Five traits and their 30 facets</a></li>
+					<li><a href="/careers/">Careers by interest type</a></li>
+					<li><a href="/careers/codes/">Holland codes and the jobs that fit them</a></li>
+					<li><a href="/strengths/">The 24 character strengths</a></li>
+				</ul>
 			</div>
 		</div>
 	</section>

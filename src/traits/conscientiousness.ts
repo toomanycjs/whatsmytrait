@@ -17,6 +17,8 @@ export const conscientiousness: TraitContent = {
 	],
 	high: 'People high on conscientiousness say they are always prepared, like to tidy up, keep their promises, work hard, carry out their plans and avoid rash decisions. In daily life that shows as punctuality, lists, tidy spaces, a steady pace, and a reputation for reliability. The costs are a difficulty relaxing, delegating or improvising.',
 	low: 'People low on conscientiousness say they leave a mess, break rules, waste time, do just enough to get by and jump into things without thinking. In daily life that shows as flexibility, spontaneity, last-minute finishes, and a tolerance for clutter that would bother others. The costs are missed deadlines and the irritation of more orderly people.',
+	highLink: { before: 'The high end has a guide of its own: ', label: 'high conscientiousness, what it means, signs and examples', href: '/guides/high-conscientiousness-meaning/', after: '.' },
+	lowLink: { before: 'The low end has a guide of its own: ', label: 'low conscientiousness, what it means, signs and examples', href: '/guides/low-conscientiousness-meaning/', after: '.' },
 	facets: [
 		{ name: 'Self-efficacy', line: 'confidence in one\'s ability to get things done.', href: '/traits/self-efficacy/' },
 		{ name: 'Orderliness', line: 'liking for tidiness and things in their place.', href: '/traits/orderliness/' },

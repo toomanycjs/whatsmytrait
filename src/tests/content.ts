@@ -15,6 +15,8 @@ export interface ScaleCopy {
 	low: string;
 	/** The trait page that explains this scale, once it exists. */
 	traitPath?: string;
+	/** Link text for traitPath, when it is not a page about this scale itself ("More about <name>" otherwise). */
+	traitLink?: string;
 }
 
 export interface TestContent {

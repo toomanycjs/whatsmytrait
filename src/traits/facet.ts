@@ -4,6 +4,7 @@
 // facets come from the spec's name and domain; the copy is written per facet
 // in facets-<domain>.ts. Facet names are the authors' own, in sentence case.
 import type { Citation, TraitContent } from './content';
+import ipip300 from '../data/ipip-neo-300-statements.json';
 
 export type DomainId = 'N' | 'E' | 'O' | 'A' | 'C';
 
@@ -34,6 +35,10 @@ export interface FacetSpec {
 	predicts: { text: string; cite: Citation }[];
 	/** One sentence with one link, shown under the summary. */
 	seeAlso?: { before: string; label: string; href: string; after: string }[];
+	/** A meta description written for the searches the page gets; a template is used otherwise. */
+	description?: string;
+	/** A sentence added to the definition, for facets that matter beyond the Big Five. */
+	definitionNote?: string;
 }
 
 /** An item as the instrument data file lists it. */
@@ -48,6 +53,16 @@ export interface FacetItem {
 export const facetSlug = (name: string) => name.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 export const facetPath = (name: string) => `/traits/${facetSlug(name)}/`;
 
+/** Short domain names for title tags, which must stay under 60 characters. */
+const TITLE_DOMAIN: Record<DomainId, string> = { N: 'neuroticism', E: 'extraversion', O: 'openness', A: 'agreeableness', C: 'conscientiousness' };
+
+/** The title tag names the parent trait, since searchers ask which trait a facet belongs to. */
+export function facetTitle(name: string, domain: DomainId): string {
+	const d = TITLE_DOMAIN[domain];
+	const options = [`${name}, a facet of ${d}: meaning and scores`, `${name}, a facet of ${d}: what it means`, `${name}: the ${d} facet explained`];
+	return options.find((t) => t.length < 60) ?? options[options.length - 1];
+}
+
 const SHORT_SCALE = 'Four items make a short scale. A facet score moves more between attempts than the 24-item domain score, and it describes a tendency in ordinary life as the person reports it, not a diagnosis of anything.';
 
 export function facet(spec: FacetSpec, all: FacetSpec[], instrumentItems: FacetItem[]): TraitContent {
@@ -58,12 +73,19 @@ export function facet(spec: FacetSpec, all: FacetSpec[], instrumentItems: FacetI
 	const scaleItems = instrumentItems.filter((it) => it.scale === spec.id).sort((a, b) => a.n - b.n);
 	if (scaleItems.length !== spec.items.length) throw new Error(`facet ${spec.id}: ${spec.items.length} item lines for ${scaleItems.length} items`);
 	const items = scaleItems.map((it, i) => ({ text: it.text.replace(/\.$/, ''), line: spec.items[i], reversed: it.key < 0 }));
+	// The other six statements of the facet's ten-item IPIP-NEO-300 scale, worded
+	// exactly as the key page gives them (the four above are a subset of the ten).
+	const in120 = new Set(scaleItems.map((it) => it.text));
+	const longer = (ipip300.facets as Record<string, { text: string; key: number }[]>)[spec.id];
+	if (!longer) throw new Error(`facet ${spec.id}: no IPIP-NEO-300 items`);
+	const moreItems = longer.filter((it) => !in120.has(it.text)).map((it) => ({ text: it.text.replace(/\.("?)$/, '$1'), reversed: it.key < 0 }));
+	const definition = `${spec.name} is one of the six facets of ${domainLower} in the Big Five${spec.publishedName ? `, published by the scale's authors as ${spec.publishedName}` : ''}.${spec.definitionNote ? ` ${spec.definitionNote}` : ''}`;
 	return {
 		path: facetPath(spec.name),
-		title: `${spec.name}: what a high or low score means`,
-		description: `What the ${lower} facet of ${domainLower} is, what high and low scores look like day to day, what the research finds it predicts, and where people fall.`,
+		title: facetTitle(spec.name, spec.domain),
+		description: spec.description ?? `${spec.name} is a facet of ${domainLower} in the Big Five. What high and low scores look like, the statements that measure it, and where people fall.`,
 		name: spec.name,
-		subtitle: spec.publishedName ? `A facet of ${domainLower}, published as ${spec.publishedName}. Four items in the IPIP-NEO-120.` : `A facet of ${domainLower}. Four items in the IPIP-NEO-120.`,
+		subtitle: definition,
 		breadcrumb: spec.name,
 		summary: spec.summary,
 		seeAlso: spec.seeAlso,
@@ -73,6 +95,7 @@ export function facet(spec: FacetSpec, all: FacetSpec[], instrumentItems: FacetI
 		facetsHeading: 'Parent domain',
 		facets: [{ name: domain.name, line: `the broad trait this facet belongs to, with five sibling facets.`, href: domain.href }],
 		items,
+		moreItems,
 		predicts: spec.predicts,
 		strips: [{ instrument: 'ipip-neo-120', scale: spec.id, group: 'all', label: `IPIP-NEO-120, ${lower}, 4 items`, testHref: '/tests/big-five/', name: spec.name }],
 		test: { href: '/tests/big-five/', label: 'Take the Big Five test' },

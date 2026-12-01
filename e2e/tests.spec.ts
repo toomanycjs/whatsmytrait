@@ -42,6 +42,18 @@ const TESTS = [
 	{ path: '/tests/emotional-intelligence/', items: 68, domains: 7, facets: 0 },
 	{ path: '/tests/interpersonal-style/', items: 32, domains: 8, facets: 0 },
 	{ path: '/tests/character-strengths/', items: 96, domains: 24, facets: 0 },
+	{ path: '/tests/life-satisfaction/', items: 5, domains: 1, facets: 0 },
+	{ path: '/tests/life-satisfaction/', items: 5, domains: 1, facets: 0, phone: true },
+	{ path: '/tests/flourishing/', items: 8, domains: 1, facets: 0 },
+	{ path: '/tests/self-compassion/', items: 26, domains: 1, facets: 6 },
+	{ path: '/tests/self-compassion/', items: 26, domains: 1, facets: 6, phone: true },
+	{ path: '/tests/self-compassion/short/', items: 12, domains: 1, facets: 0 },
+	{ path: '/tests/overthinking/', items: 16, domains: 2, facets: 0 },
+	{ path: '/tests/overthinking/', items: 16, domains: 2, facets: 0, phone: true },
+	{ path: '/tests/dark-traits/', items: 20, domains: 3, facets: 0 },
+	{ path: '/tests/relationship-insecurity/', items: 7, domains: 1, facets: 0 },
+	{ path: '/tests/risk-taker/', items: 30, domains: 3, facets: 0 },
+	{ path: '/tests/risk-taker/', items: 30, domains: 3, facets: 0, phone: true },
 ];
 
 async function answerScreen(page: Page, count: number, key: string) {

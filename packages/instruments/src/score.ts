@@ -59,7 +59,16 @@ export function score(instrument: Instrument, responses: Responses): ScoreResult
 			answered++;
 		}
 		if (answered < items.length) allAnswered = false;
-		const raw = instrument.scoring.method === 'mean' ? (answered ? total / answered : 0) : total;
+		let raw = instrument.scoring.method === 'mean' ? (answered ? total / answered : 0) : total;
+		// A domain scored as the mean of its facet means: each facet's mean is
+		// computed here, so the result does not depend on the order of scales.
+		if (instrument.scoring.domain === 'mean-of-facets' && scale.facets?.length && answered) {
+			const means = scale.facets.map((f) => {
+				const vals = instrument.items.filter((it) => it.scale === f && responses[it.n] != null).map((it) => itemValue(instrument, it, responses[it.n] as number));
+				return vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null;
+			}).filter((m): m is number => m !== null);
+			raw = means.reduce((a, b) => a + b, 0) / means.length;
+		}
 		scales[scale.id] = { raw, answered, of: items.length, ...scaleRange(instrument, scale.id) };
 	}
 	return { instrument: instrument.id, version: instrument.version, scales, complete: allAnswered };

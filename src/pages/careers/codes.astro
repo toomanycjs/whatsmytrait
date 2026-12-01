@@ -8,6 +8,7 @@ import PageMeta from '../../components/PageMeta.astro';
 import { HOLLAND_CODES, ONET_BROWSE } from '../../careers/codes';
 import { NCS, ONET_CREDIT } from '../../careers/content';
 import { CAREER_TYPES } from '../../careers/registry';
+import { PAIRS, codePath, hasPage } from '../../careers/code-lists';
 
 const typeName = Object.fromEntries(CAREER_TYPES.map((t) => [t.code, t.name]));
 const spell = (code: string) => code.split('').map((c) => typeName[c].toLowerCase()).join(', ');
@@ -28,6 +29,16 @@ const spell = (code: string) => code.split('').map((c) => typeName[c].toLowerCas
 		</div>
 	</section>
 
+	<section class="section" id="job-lists">
+		<div class="wrap row">
+			<div class="aside"><h2>Job lists by code</h2><p>Every UK job mapped from O*NET occupations with each code, not just five.</p></div>
+			<div class="main">
+				<p>By first letter: {CAREER_TYPES.map((t, i) => <Fragment>{i > 0 && ', '}<a href={codePath(t.code)}>{t.name.toLowerCase()} jobs</a></Fragment>)}.</p>
+				<p>By two-letter code: {PAIRS.map((x, i) => <Fragment>{i > 0 && ', '}<a href={codePath(x.code)}>{x.code}</a></Fragment>)}.</p>
+			</div>
+		</div>
+	</section>
+
 	{HOLLAND_CODES.map((c) => (
 		<section class="section" id={c.code.toLowerCase()}>
 			<div class="wrap row">
@@ -37,6 +48,7 @@ const spell = (code: string) => code.split('').map((c) => typeName[c].toLowerCas
 					<ul>
 						{c.jobs.map((j) => <li><a href={`${NCS}${j.ncs}`} rel="noopener">{j.title}</a><span class="quiet"> {j.onet}</span></li>)}
 					</ul>
+					{hasPage(c.code.slice(0, 2)) && <p><a href={`${codePath(c.code.slice(0, 2))}#${c.code.toLowerCase()}`}>Every {c.code} job</a></p>}
 				</div>
 			</div>
 		</section>

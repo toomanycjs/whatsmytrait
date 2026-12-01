@@ -41,7 +41,7 @@ export const TEST_GROUPS: TestGroup[] = [
 			entry({ title: 'The Big Five, with the facets', href: '/tests/big-five/', why: 'Five traits and thirty facets, against a sample of over 400,000 people.' }),
 			entry({ title: 'The Big Five in five minutes', href: '/tests/big-five/short/', why: 'The five broad traits, against a sample of over 600,000 people.' }),
 			entry({ title: 'The Big Five in one minute', href: '/tests/quick/', why: 'A rough position on all five traits when you have no time.' }),
-			entry({ title: 'Introvert or extrovert?', href: '/tests/introvert-or-extrovert/', why: 'Where you sit on the one scale everyone asks about.' }),
+			entry({ title: 'Introvert, extrovert or ambivert?', href: '/tests/introvert-or-extrovert/', why: 'Where you sit on the one scale everyone asks about.' }),
 			entry({ title: 'How is my self-esteem?', href: '/tests/self-esteem/', why: 'The Rosenberg scale, the standard measure of global self-worth.' }),
 			entry({ title: 'What are my character strengths?', href: '/tests/character-strengths/', why: 'Twenty-four strengths, so your signature strengths stand out.' }),
 			entry({ title: 'How do I handle emotions?', href: '/tests/emotional-intelligence/', why: 'Seven components of trait emotional intelligence.' }),
@@ -54,6 +54,23 @@ export const TEST_GROUPS: TestGroup[] = [
 			entry({ title: 'The Big Five aspects test', href: '/tests/big-five-aspects/', why: 'Ten aspects, two under each trait, a hundred statements.' }),
 			entry({ title: 'The HEXACO personality test', href: '/tests/hexaco/', why: 'Six traits, including honesty-humility, and 24 facets.' }),
 			entry({ title: 'The 16-factor personality test', href: '/tests/16-factor/', why: "Sixteen scales built to match Cattell's factors." }),
+		],
+	},
+	{
+		name: 'Wellbeing',
+		tests: [
+			entry({ title: 'Am I satisfied with my life?', href: '/tests/life-satisfaction/', why: 'The Satisfaction With Life Scale, five statements, the standard measure.' }),
+			entry({ title: 'Am I flourishing?', href: '/tests/flourishing/', why: 'Purpose, relationships, engagement and optimism in eight statements.' }),
+			entry({ title: 'How self-compassionate am I?', href: '/tests/self-compassion/', why: 'How you treat yourself when things go wrong, with six parts.' }),
+			entry({ title: 'Self-compassion in two minutes', href: '/tests/self-compassion/short/', why: 'The twelve-item short form, one total.' }),
+		],
+	},
+	{
+		name: 'Relationships, risk and the darker side',
+		tests: [
+			entry({ title: 'Am I a risk taker?', href: '/tests/risk-taker/', why: 'Three kinds of thrill-seeking: dangerous, impulsive and calculated.' }),
+			entry({ title: 'Do I have dark triad traits?', href: '/tests/dark-traits/', why: 'Manipulativeness, grandiosity and callousness, as everyday traits.' }),
+			entry({ title: 'How secure do I feel in relationships?', href: '/tests/relationship-insecurity/', why: 'Worry about being left, betrayed or rejected.' }),
 		],
 	},
 	{
@@ -78,6 +95,7 @@ export const TEST_GROUPS: TestGroup[] = [
 			entry({ title: 'How creative am I?', href: '/tests/creativity/', why: 'Seeing yourself as an original thinker.' }),
 			entry({ title: 'How courageous am I?', href: '/tests/courage/', why: 'Taking a stand and facing discomfort.' }),
 			entry({ title: 'How trusting am I?', href: '/tests/trust/', why: 'Assuming people mean well, a facet of agreeableness.' }),
+			entry({ title: 'Am I an overthinker?', href: '/tests/overthinking/', why: 'Dwelling on the past and worrying about what is next, scored separately.' }),
 			entry({ title: 'How emotionally stable am I?', href: '/tests/emotional-stability/', why: 'How steady your moods are, the other side of neuroticism.' }),
 		],
 	},

@@ -25,6 +25,7 @@ export const FACETS_A: FacetSpec[] = [
 	},
 	{
 		id: 'A2', name: 'Morality', domain: 'A',
+		definitionNote: 'With modesty, it is one of the two Big Five facets closest to honesty-humility in the six-factor HEXACO model.',
 		summary: 'The second facet of agreeableness is straightforwardness and not using people: dealing honestly, not cheating to get ahead, and not treating other people as a means to an end. The authors call it morality. All four items are keyed in reverse, so a high score means denying the four kinds of exploitation they describe.',
 		notMean: [
 			'A low score is not a verdict on a person\'s character, and a high score is not proof of virtue. The items ask whether a person admits to using, cheating and obstructing others; people differ in how frankly they answer, and a candid answer can score lower than a flattering one.',
@@ -66,6 +67,7 @@ export const FACETS_A: FacetSpec[] = [
 	},
 	{
 		id: 'A4', name: 'Cooperation', domain: 'A',
+		description: 'Cooperation is the facet of agreeableness about avoiding conflict. What statements like ‘Love a good fight’ mean on a personality test, and what high and low scores look like.',
 		summary: 'The fourth facet of agreeableness is avoiding conflict and getting along: not relishing a fight, not shouting or insulting, and not seeking to get even. All four items are reversed, so the facet is really the absence of a taste for confrontation. The authors call it cooperation; compliance is the older name.',
 		notMean: [
 			'A low score is not violence or cruelty. It describes a person who does not mind a row, says what they think of people, and does not forget a slight; many such people are fair, and some are the ones who say what needs saying.',
@@ -87,6 +89,7 @@ export const FACETS_A: FacetSpec[] = [
 	},
 	{
 		id: 'A5', name: 'Modesty', domain: 'A',
+		description: 'Modesty is a facet of agreeableness in the Big Five. What ‘Boast about my virtues’ and the other test statements mean, and what a high or low modesty score looks like.',
 		summary: 'The fifth facet of agreeableness is not thinking oneself better than others: declining to boast, and holding a modest opinion of one\'s own merits. All four items are reversed, so a high score means disagreeing with statements of superiority. It is close to the humility of the six-factor model.',
 		notMean: [
 			'A low score is not a verdict of arrogance. Thinking well of oneself is also what confidence and sound self-esteem look like from the inside, and a person can hold a high opinion of their abilities while treating everyone around them with respect.',

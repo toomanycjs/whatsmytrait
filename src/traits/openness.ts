@@ -17,6 +17,8 @@ export const openness: TraitContent = {
 	],
 	high: 'People high on openness say they have a vivid imagination, love to read challenging material, see beauty where others do not, prefer variety to routine and experience their emotions intensely. In daily life that shows as a wide range of interests, a taste for art, music and ideas, boredom with repetition, and a readiness to question conventions, including political ones.',
 	low: 'People low on openness say they prefer to stick with what they know, dislike changes, avoid philosophical discussions and have little interest in art museums or poetry. In daily life that shows as settled habits, practical judgement, a liking for clear rules and familiar places, and impatience with speculation. Many low scorers are expert at the concrete work they have chosen.',
+	highLink: { before: 'The high end has a guide of its own: ', label: 'high openness, what it means, signs and examples', href: '/guides/high-openness-meaning/', after: '.' },
+	lowLink: { before: 'The low end has a guide of its own: ', label: 'low openness, what it means, signs and examples', href: '/guides/low-openness-meaning/', after: '.' },
 	facets: [
 		{ name: 'Imagination', line: 'how much a person lives in fantasy and daydream rather than only in the concrete present.', href: '/traits/imagination/' },
 		{ name: 'Artistic interests', line: 'liking for art, music, poetry and beauty.', href: '/traits/artistic-interests/' },

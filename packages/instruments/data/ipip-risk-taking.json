@@ -1,0 +1,240 @@
+{
+	"id": "ipip-risk-taking",
+	"version": 1,
+	"name": "Thrill-seeking: dangerous, impulsive and calculated",
+	"items_note": "The three IPIP sensation-seeking facet scales after Hoyle and colleagues (2002), from the single constructs key page (newSingleConstructsKey.htm, saved in docs/sources/ipip/, re-checked 30 November 2026), items interleaved.",
+	"source": {
+		"paper": "Hoyle, R. H., Stephenson, M. T., Palmgreen, P., Lorch, E. P., & Donohew, R. L. (2002). Reliability and validity of a brief measure of sensation seeking. Personality and Individual Differences, 32(3), 401-414",
+		"doi": "10.1016/S0191-8869(01)00032-0",
+		"keyUrl": "https://ipip.ori.org/newSingleConstructsKey.htm",
+		"scoringUrl": "https://ipip.ori.org/newScoringInstructions.htm",
+		"accessed": "2026-11-30"
+	},
+	"licence": {
+		"text": "Public domain (IPIP). Permission is granted automatically for any person to use IPIP items for any purpose, commercial or non-commercial.",
+		"url": "https://ipip.ori.org/newPermission.htm",
+		"credit": "International Personality Item Pool, https://ipip.ori.org/"
+	},
+	"instructions": "Describe yourself as you generally are now, not as you wish to be in the future. Describe yourself as you honestly see yourself, in relation to other people you know of the same sex as you are, and roughly your same age.",
+	"response": {
+		"type": "likert",
+		"points": 5,
+		"labels": [
+			"Very Inaccurate",
+			"Moderately Inaccurate",
+			"Neither Accurate Nor Inaccurate",
+			"Moderately Accurate",
+			"Very Accurate"
+		]
+	},
+	"scales": [
+		{
+			"id": "DT",
+			"name": "Dangerous thrill-seeking",
+			"publishedName": "Sensation-Seeking: Dangerous thrill-seeking"
+		},
+		{
+			"id": "IT",
+			"name": "Impulsive thrill-seeking",
+			"publishedName": "Sensation-Seeking: Impulsive thrill-seeking"
+		},
+		{
+			"id": "CT",
+			"name": "Calculated thrill-seeking",
+			"publishedName": "Sensation-Seeking: Calculated thrill-seeking"
+		}
+	],
+	"scoring": {
+		"method": "sum",
+		"reverse": "points+1-x"
+	},
+	"norms": null,
+	"reliability": {
+		"DT": 0.86,
+		"IT": 0.84,
+		"CT": 0.78
+	},
+	"reliabilitySource": "Coefficient alpha as given on the IPIP key page, https://ipip.ori.org/newSingleConstructsKey.htm, from the Eugene-Springfield Community Sample, accessed 30 November 2026.",
+	"items": [
+		{
+			"n": 1,
+			"text": "Love dangerous situations.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 2,
+			"text": "Do crazy things.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 3,
+			"text": "Face danger confidently.",
+			"scale": "CT",
+			"key": 1
+		},
+		{
+			"n": 4,
+			"text": "Like to do frightening things.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 5,
+			"text": "Act wild and crazy.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 6,
+			"text": "Am willing to take risks.",
+			"scale": "CT",
+			"key": 1
+		},
+		{
+			"n": 7,
+			"text": "Might actually enjoy being caught in an earthquake or tornado.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 8,
+			"text": "Do unexpected things.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 9,
+			"text": "Would be good at rescuing people from a burning building.",
+			"scale": "CT",
+			"key": 1
+		},
+		{
+			"n": 10,
+			"text": "Would like to try bungee jumping.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 11,
+			"text": "Like to act on a whim.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 12,
+			"text": "Would love to explore strange places.",
+			"scale": "CT",
+			"key": 1
+		},
+		{
+			"n": 13,
+			"text": "Might enjoy the thrill of being lost at sea.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 14,
+			"text": "Am easily talked into doing silly things.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 15,
+			"text": "Am open to new experiences.",
+			"scale": "CT",
+			"key": 1
+		},
+		{
+			"n": 16,
+			"text": "Might enjoy a free fall from an airplane.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 17,
+			"text": "Am unpredictable, people never know what I am going to say.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 18,
+			"text": "Am a physical coward.",
+			"scale": "CT",
+			"key": -1
+		},
+		{
+			"n": 19,
+			"text": "Would enjoy being out on a sailboat during a storm.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 20,
+			"text": "Enjoy wild flights of fantasy.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 21,
+			"text": "Would never go riding down a stretch of rapids in a canoe.",
+			"scale": "CT",
+			"key": -1
+		},
+		{
+			"n": 22,
+			"text": "Prefer fear to boredom.",
+			"scale": "DT",
+			"key": 1
+		},
+		{
+			"n": 23,
+			"text": "Have persuaded others to do something really adventurous or crazy.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 24,
+			"text": "Try to stay inside when the weather is bad.",
+			"scale": "CT",
+			"key": -1
+		},
+		{
+			"n": 25,
+			"text": "Would fear walking in a high-crime part of a city.",
+			"scale": "DT",
+			"key": -1
+		},
+		{
+			"n": 26,
+			"text": "Seek adventure.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 27,
+			"text": "Am afraid of heights.",
+			"scale": "CT",
+			"key": -1
+		},
+		{
+			"n": 28,
+			"text": "Would never go hang gliding or bungee jumping.",
+			"scale": "DT",
+			"key": -1
+		},
+		{
+			"n": 29,
+			"text": "Take risks.",
+			"scale": "IT",
+			"key": 1
+		},
+		{
+			"n": 30,
+			"text": "Am afraid of large dogs.",
+			"scale": "CT",
+			"key": -1
+		}
+	]
+}

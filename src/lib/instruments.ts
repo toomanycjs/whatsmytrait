@@ -52,4 +52,12 @@ export const TEST_PATHS: Record<string, string> = {
 	'ipip-ei': '/tests/emotional-intelligence/',
 	'ipip-ipc': '/tests/interpersonal-style/',
 	'ipip-via-r': '/tests/character-strengths/',
+	swls: '/tests/life-satisfaction/',
+	flourishing: '/tests/flourishing/',
+	scs: '/tests/self-compassion/',
+	'scs-sf': '/tests/self-compassion/short/',
+	'ipip-overthinking': '/tests/overthinking/',
+	'ipip-dark-traits': '/tests/dark-traits/',
+	'ipip-relationship-insecurity': '/tests/relationship-insecurity/',
+	'ipip-risk-taking': '/tests/risk-taker/',
 };

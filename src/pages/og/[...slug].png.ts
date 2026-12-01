@@ -46,6 +46,8 @@ export async function getStaticPaths() {
 	for (const f of FACETS) paths.push({ params: { slug: f.path.replace(/^\/|\/$/g, '') }, props: { title: f.name, section: 'traits' } });
 	const { CAREER_TYPES } = await import('../../careers/registry');
 	for (const c of CAREER_TYPES) paths.push({ params: { slug: c.path.replace(/^\/|\/$/g, '') }, props: { title: `${c.name} careers`, section: 'careers' } });
+	const { CODE_LIST_PAGES } = await import('../../careers/code-lists');
+	for (const c of CODE_LIST_PAGES) paths.push({ params: { slug: c.path.replace(/^\/|\/$/g, '') }, props: { title: c.h1, section: 'careers' } });
 	for (const e of await getCollection('guides', (x) => !x.data.draft)) paths.push({ params: { slug: `guides/${e.id}` }, props: { title: e.data.question ?? e.data.title, section: 'guides' } });
 	for (const e of await getCollection('compare', (x) => !x.data.draft)) paths.push({ params: { slug: `compare/${e.id}` }, props: { title: e.data.question ?? e.data.title, section: 'compare' } });
 	// De-duplicate by slug (a static page may also appear in a registry).

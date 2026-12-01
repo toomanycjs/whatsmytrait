@@ -1,0 +1,1265 @@
+{
+	"_source": "https://ipip.ori.org/newNEOFacetsKey.htm, saved as docs/sources/ipip/newNEOFacetsKey.htm. Built by scripts/instruments/ipip-neo-300-statements.py; do not edit by hand.",
+	"facets": {
+		"N1": [
+			{
+				"text": "Worry about things.",
+				"key": 1
+			},
+			{
+				"text": "Fear for the worst.",
+				"key": 1
+			},
+			{
+				"text": "Am afraid of many things.",
+				"key": 1
+			},
+			{
+				"text": "Get stressed out easily.",
+				"key": 1
+			},
+			{
+				"text": "Get caught up in my problems.",
+				"key": 1
+			},
+			{
+				"text": "Am not easily bothered by things.",
+				"key": -1
+			},
+			{
+				"text": "Am relaxed most of the time.",
+				"key": -1
+			},
+			{
+				"text": "Am not easily disturbed by events.",
+				"key": -1
+			},
+			{
+				"text": "Don't worry about things that have already happened.",
+				"key": -1
+			},
+			{
+				"text": "Adapt easily to new situations.",
+				"key": -1
+			}
+		],
+		"N2": [
+			{
+				"text": "Get angry easily.",
+				"key": 1
+			},
+			{
+				"text": "Get irritated easily.",
+				"key": 1
+			},
+			{
+				"text": "Get upset easily.",
+				"key": 1
+			},
+			{
+				"text": "Am often in a bad mood.",
+				"key": 1
+			},
+			{
+				"text": "Lose my temper.",
+				"key": 1
+			},
+			{
+				"text": "Rarely get irritated.",
+				"key": -1
+			},
+			{
+				"text": "Seldom get mad.",
+				"key": -1
+			},
+			{
+				"text": "Am not easily annoyed.",
+				"key": -1
+			},
+			{
+				"text": "Keep my cool.",
+				"key": -1
+			},
+			{
+				"text": "Rarely complain.",
+				"key": -1
+			}
+		],
+		"N3": [
+			{
+				"text": "Often feel blue.",
+				"key": 1
+			},
+			{
+				"text": "Dislike myself.",
+				"key": 1
+			},
+			{
+				"text": "Am often down in the dumps.",
+				"key": 1
+			},
+			{
+				"text": "Have a low opinion of myself.",
+				"key": 1
+			},
+			{
+				"text": "Have frequent mood swings.",
+				"key": 1
+			},
+			{
+				"text": "Feel desperate.",
+				"key": 1
+			},
+			{
+				"text": "Feel that my life lacks direction.",
+				"key": 1
+			},
+			{
+				"text": "Seldom feel blue.",
+				"key": -1
+			},
+			{
+				"text": "Feel comfortable with myself.",
+				"key": -1
+			},
+			{
+				"text": "Am very pleased with myself.",
+				"key": -1
+			}
+		],
+		"N4": [
+			{
+				"text": "Am easily intimidated.",
+				"key": 1
+			},
+			{
+				"text": "Am afraid that I will do the wrong thing.",
+				"key": 1
+			},
+			{
+				"text": "Find it difficult to approach others.",
+				"key": 1
+			},
+			{
+				"text": "Am afraid to draw attention to myself.",
+				"key": 1
+			},
+			{
+				"text": "Only feel comfortable with friends.",
+				"key": 1
+			},
+			{
+				"text": "Stumble over my words.",
+				"key": 1
+			},
+			{
+				"text": "Am not embarrassed easily.",
+				"key": -1
+			},
+			{
+				"text": "Am comfortable in unfamiliar situations.",
+				"key": -1
+			},
+			{
+				"text": "Am not bothered by difficult social situations.",
+				"key": -1
+			},
+			{
+				"text": "Am able to stand up for myself.",
+				"key": -1
+			}
+		],
+		"N5": [
+			{
+				"text": "Often eat too much.",
+				"key": 1
+			},
+			{
+				"text": "Don't know why I do some of the things I do.",
+				"key": 1
+			},
+			{
+				"text": "Do things I later regret.",
+				"key": 1
+			},
+			{
+				"text": "Go on binges.",
+				"key": 1
+			},
+			{
+				"text": "Love to eat.",
+				"key": 1
+			},
+			{
+				"text": "Rarely overindulge.",
+				"key": -1
+			},
+			{
+				"text": "Easily resist temptations.",
+				"key": -1
+			},
+			{
+				"text": "Am able to control my cravings.",
+				"key": -1
+			},
+			{
+				"text": "Never spend more than I can afford.",
+				"key": -1
+			},
+			{
+				"text": "Never splurge.",
+				"key": -1
+			}
+		],
+		"N6": [
+			{
+				"text": "Panic easily.",
+				"key": 1
+			},
+			{
+				"text": "Become overwhelmed by events.",
+				"key": 1
+			},
+			{
+				"text": "Feel that I'm unable to deal with things.",
+				"key": 1
+			},
+			{
+				"text": "Can't make up my mind.",
+				"key": 1
+			},
+			{
+				"text": "Get overwhelmed by emotions.",
+				"key": 1
+			},
+			{
+				"text": "Remain calm under pressure.",
+				"key": -1
+			},
+			{
+				"text": "Can handle complex problems.",
+				"key": -1
+			},
+			{
+				"text": "Know how to cope.",
+				"key": -1
+			},
+			{
+				"text": "Readily overcome setbacks.",
+				"key": -1
+			},
+			{
+				"text": "Am calm even in tense situations.",
+				"key": -1
+			}
+		],
+		"E1": [
+			{
+				"text": "Make friends easily.",
+				"key": 1
+			},
+			{
+				"text": "Warm up quickly to others.",
+				"key": 1
+			},
+			{
+				"text": "Feel comfortable around people.",
+				"key": 1
+			},
+			{
+				"text": "Act comfortably with others.",
+				"key": 1
+			},
+			{
+				"text": "Cheer people up.",
+				"key": 1
+			},
+			{
+				"text": "Am hard to get to know.",
+				"key": -1
+			},
+			{
+				"text": "Often feel uncomfortable around others.",
+				"key": -1
+			},
+			{
+				"text": "Avoid contacts with others.",
+				"key": -1
+			},
+			{
+				"text": "Am not really interested in others.",
+				"key": -1
+			},
+			{
+				"text": "Keep others at a distance.",
+				"key": -1
+			}
+		],
+		"E2": [
+			{
+				"text": "Love large parties.",
+				"key": 1
+			},
+			{
+				"text": "Talk to a lot of different people at parties.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy being part of a group.",
+				"key": 1
+			},
+			{
+				"text": "Involve others in what I am doing.",
+				"key": 1
+			},
+			{
+				"text": "Love surprise parties.",
+				"key": 1
+			},
+			{
+				"text": "Prefer to be alone.",
+				"key": -1
+			},
+			{
+				"text": "Want to be left alone.",
+				"key": -1
+			},
+			{
+				"text": "Don't like crowded events.",
+				"key": -1
+			},
+			{
+				"text": "Avoid crowds.",
+				"key": -1
+			},
+			{
+				"text": "Seek quiet.",
+				"key": -1
+			}
+		],
+		"E3": [
+			{
+				"text": "Take charge.",
+				"key": 1
+			},
+			{
+				"text": "Try to lead others.",
+				"key": 1
+			},
+			{
+				"text": "Can talk others into doing things.",
+				"key": 1
+			},
+			{
+				"text": "Seek to influence others.",
+				"key": 1
+			},
+			{
+				"text": "Take control of things.",
+				"key": 1
+			},
+			{
+				"text": "Wait for others to lead the way.",
+				"key": -1
+			},
+			{
+				"text": "Keep in the background.",
+				"key": -1
+			},
+			{
+				"text": "Have little to say.",
+				"key": -1
+			},
+			{
+				"text": "Don't like to draw attention to myself.",
+				"key": -1
+			},
+			{
+				"text": "Hold back my opinions.",
+				"key": -1
+			}
+		],
+		"E4": [
+			{
+				"text": "Am always busy.",
+				"key": 1
+			},
+			{
+				"text": "Am always on the go.",
+				"key": 1
+			},
+			{
+				"text": "Do a lot in my spare time.",
+				"key": 1
+			},
+			{
+				"text": "Can manage many things at the same time.",
+				"key": 1
+			},
+			{
+				"text": "React quickly.",
+				"key": 1
+			},
+			{
+				"text": "Like to take it easy.",
+				"key": -1
+			},
+			{
+				"text": "Like to take my time.",
+				"key": -1
+			},
+			{
+				"text": "Like a leisurely lifestyle.",
+				"key": -1
+			},
+			{
+				"text": "Let things proceed at their own pace.",
+				"key": -1
+			},
+			{
+				"text": "React slowly.",
+				"key": -1
+			}
+		],
+		"E5": [
+			{
+				"text": "Love excitement.",
+				"key": 1
+			},
+			{
+				"text": "Seek adventure.",
+				"key": 1
+			},
+			{
+				"text": "Love action.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy being part of a loud crowd.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy being reckless.",
+				"key": 1
+			},
+			{
+				"text": "Act wild and crazy.",
+				"key": 1
+			},
+			{
+				"text": "Am willing to try anything once.",
+				"key": 1
+			},
+			{
+				"text": "Seek danger.",
+				"key": 1
+			},
+			{
+				"text": "Would never go hang gliding or bungee jumping.",
+				"key": -1
+			},
+			{
+				"text": "Dislike loud music.",
+				"key": -1
+			}
+		],
+		"E6": [
+			{
+				"text": "Radiate joy.",
+				"key": 1
+			},
+			{
+				"text": "Have a lot of fun.",
+				"key": 1
+			},
+			{
+				"text": "Express childlike joy.",
+				"key": 1
+			},
+			{
+				"text": "Laugh my way through life.",
+				"key": 1
+			},
+			{
+				"text": "Love life.",
+				"key": 1
+			},
+			{
+				"text": "Look at the bright side of life.",
+				"key": 1
+			},
+			{
+				"text": "Laugh aloud.",
+				"key": 1
+			},
+			{
+				"text": "Amuse my friends.",
+				"key": 1
+			},
+			{
+				"text": "Am not easily amused.",
+				"key": -1
+			},
+			{
+				"text": "Seldom joke around.",
+				"key": -1
+			}
+		],
+		"O1": [
+			{
+				"text": "Have a vivid imagination.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy wild flights of fantasy.",
+				"key": 1
+			},
+			{
+				"text": "Love to daydream.",
+				"key": 1
+			},
+			{
+				"text": "Like to get lost in thought.",
+				"key": 1
+			},
+			{
+				"text": "Indulge in my fantasies.",
+				"key": 1
+			},
+			{
+				"text": "Spend time reflecting on things.",
+				"key": 1
+			},
+			{
+				"text": "Seldom daydream.",
+				"key": -1
+			},
+			{
+				"text": "Do not have a good imagination.",
+				"key": -1
+			},
+			{
+				"text": "Seldom get lost in thought.",
+				"key": -1
+			},
+			{
+				"text": "Have difficulty imagining things.",
+				"key": -1
+			}
+		],
+		"O2": [
+			{
+				"text": "Believe in the importance of art.",
+				"key": 1
+			},
+			{
+				"text": "Like music.",
+				"key": 1
+			},
+			{
+				"text": "See beauty in things that others might not notice.",
+				"key": 1
+			},
+			{
+				"text": "Love flowers.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy the beauty of nature.",
+				"key": 1
+			},
+			{
+				"text": "Do not like art.",
+				"key": -1
+			},
+			{
+				"text": "Do not like poetry.",
+				"key": -1
+			},
+			{
+				"text": "Do not enjoy going to art museums.",
+				"key": -1
+			},
+			{
+				"text": "Do not like concerts.",
+				"key": -1
+			},
+			{
+				"text": "Do not enjoy watching dance performances.",
+				"key": -1
+			}
+		],
+		"O3": [
+			{
+				"text": "Experience my emotions intensely.",
+				"key": 1
+			},
+			{
+				"text": "Feel others' emotions.",
+				"key": 1
+			},
+			{
+				"text": "Am passionate about causes.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy examining myself and my life.",
+				"key": 1
+			},
+			{
+				"text": "Try to understand myself.",
+				"key": 1
+			},
+			{
+				"text": "Seldom get emotional.",
+				"key": -1
+			},
+			{
+				"text": "Am not easily affected by my emotions.",
+				"key": -1
+			},
+			{
+				"text": "Rarely notice my emotional reactions.",
+				"key": -1
+			},
+			{
+				"text": "Experience very few emotional highs and lows.",
+				"key": -1
+			},
+			{
+				"text": "Don't understand people who get emotional.",
+				"key": -1
+			}
+		],
+		"O4": [
+			{
+				"text": "Prefer variety to routine.",
+				"key": 1
+			},
+			{
+				"text": "Like to visit new places.",
+				"key": 1
+			},
+			{
+				"text": "Am interested in many things.",
+				"key": 1
+			},
+			{
+				"text": "Like to begin new things.",
+				"key": 1
+			},
+			{
+				"text": "Prefer to stick with things that I know.",
+				"key": -1
+			},
+			{
+				"text": "Dislike changes.",
+				"key": -1
+			},
+			{
+				"text": "Don't like the idea of change.",
+				"key": -1
+			},
+			{
+				"text": "Am a creature of habit.",
+				"key": -1
+			},
+			{
+				"text": "Dislike new foods.",
+				"key": -1
+			},
+			{
+				"text": "Am attached to conventional ways.",
+				"key": -1
+			}
+		],
+		"O5": [
+			{
+				"text": "Like to solve complex problems.",
+				"key": 1
+			},
+			{
+				"text": "Love to read challenging material.",
+				"key": 1
+			},
+			{
+				"text": "Have a rich vocabulary.",
+				"key": 1
+			},
+			{
+				"text": "Can handle a lot of information.",
+				"key": 1
+			},
+			{
+				"text": "Enjoy thinking about things.",
+				"key": 1
+			},
+			{
+				"text": "Am not interested in abstract ideas.",
+				"key": -1
+			},
+			{
+				"text": "Avoid philosophical discussions.",
+				"key": -1
+			},
+			{
+				"text": "Have difficulty understanding abstract ideas.",
+				"key": -1
+			},
+			{
+				"text": "Am not interested in theoretical discussions.",
+				"key": -1
+			},
+			{
+				"text": "Avoid difficult reading material.",
+				"key": -1
+			}
+		],
+		"O6": [
+			{
+				"text": "Tend to vote for liberal political candidates.",
+				"key": 1
+			},
+			{
+				"text": "Believe that there is no absolute right and wrong.",
+				"key": 1
+			},
+			{
+				"text": "punishment.",
+				"key": 1
+			},
+			{
+				"text": "Believe in one true religion.",
+				"key": -1
+			},
+			{
+				"text": "Tend to vote for conservative political candidates.",
+				"key": -1
+			},
+			{
+				"text": "Believe that too much tax money goes to support artists.",
+				"key": -1
+			},
+			{
+				"text": "Believe laws should be strictly enforced.",
+				"key": -1
+			},
+			{
+				"text": "Believe that we coddle criminals too much.",
+				"key": -1
+			},
+			{
+				"text": "Believe that we should be tough on crime.",
+				"key": -1
+			},
+			{
+				"text": "Like to stand during the national anthem.",
+				"key": -1
+			}
+		],
+		"A1": [
+			{
+				"text": "Trust others.",
+				"key": 1
+			},
+			{
+				"text": "Believe that others have good intentions.",
+				"key": 1
+			},
+			{
+				"text": "Trust what people say.",
+				"key": 1
+			},
+			{
+				"text": "Believe that people are basically moral.",
+				"key": 1
+			},
+			{
+				"text": "Believe in human goodness.",
+				"key": 1
+			},
+			{
+				"text": "Think that all will be well.",
+				"key": 1
+			},
+			{
+				"text": "Distrust people.",
+				"key": -1
+			},
+			{
+				"text": "Suspect hidden motives in others.",
+				"key": -1
+			},
+			{
+				"text": "Am wary of others.",
+				"key": -1
+			},
+			{
+				"text": "Believe that people are essentially evil.",
+				"key": -1
+			}
+		],
+		"A2": [
+			{
+				"text": "Would never cheat on my taxes.",
+				"key": 1
+			},
+			{
+				"text": "Stick to the rules.",
+				"key": 1
+			},
+			{
+				"text": "Use flattery to get ahead.",
+				"key": -1
+			},
+			{
+				"text": "Use others for my own ends.",
+				"key": -1
+			},
+			{
+				"text": "Know how to get around the rules.",
+				"key": -1
+			},
+			{
+				"text": "Cheat to get ahead.",
+				"key": -1
+			},
+			{
+				"text": "Put people under pressure.",
+				"key": -1
+			},
+			{
+				"text": "Pretend to be concerned for others.",
+				"key": -1
+			},
+			{
+				"text": "Take advantage of others.",
+				"key": -1
+			},
+			{
+				"text": "Obstruct others' plans.",
+				"key": -1
+			}
+		],
+		"A3": [
+			{
+				"text": "Make people feel welcome.",
+				"key": 1
+			},
+			{
+				"text": "Anticipate the needs of others.",
+				"key": 1
+			},
+			{
+				"text": "Love to help others.",
+				"key": 1
+			},
+			{
+				"text": "Am concerned about others.",
+				"key": 1
+			},
+			{
+				"text": "Have a good word for everyone.",
+				"key": 1
+			},
+			{
+				"text": "Look down on others.",
+				"key": -1
+			},
+			{
+				"text": "Am indifferent to the feelings of others.",
+				"key": -1
+			},
+			{
+				"text": "Make people feel uncomfortable.",
+				"key": -1
+			},
+			{
+				"text": "Turn my back on others.",
+				"key": -1
+			},
+			{
+				"text": "Take no time for others.",
+				"key": -1
+			}
+		],
+		"A4": [
+			{
+				"text": "Am easy to satisfy.",
+				"key": 1
+			},
+			{
+				"text": "Can't stand confrontations.",
+				"key": 1
+			},
+			{
+				"text": "Hate to seem pushy.",
+				"key": 1
+			},
+			{
+				"text": "Have a sharp tongue.",
+				"key": -1
+			},
+			{
+				"text": "Contradict others.",
+				"key": -1
+			},
+			{
+				"text": "Love a good fight.",
+				"key": -1
+			},
+			{
+				"text": "Yell at people.",
+				"key": -1
+			},
+			{
+				"text": "Insult people.",
+				"key": -1
+			},
+			{
+				"text": "Get back at others.",
+				"key": -1
+			},
+			{
+				"text": "Hold a grudge.",
+				"key": -1
+			}
+		],
+		"A5": [
+			{
+				"text": "Dislike being the center of attention.",
+				"key": 1
+			},
+			{
+				"text": "Dislike talking about myself.",
+				"key": 1
+			},
+			{
+				"text": "Consider myself an average person.",
+				"key": 1
+			},
+			{
+				"text": "Seldom toot my own horn.",
+				"key": 1
+			},
+			{
+				"text": "Believe that I am better than others.",
+				"key": -1
+			},
+			{
+				"text": "Think highly of myself.",
+				"key": -1
+			},
+			{
+				"text": "Have a high opinion of myself.",
+				"key": -1
+			},
+			{
+				"text": "Know the answers to many questions.",
+				"key": -1
+			},
+			{
+				"text": "Boast about my virtues.",
+				"key": -1
+			},
+			{
+				"text": "Make myself the center of attention.",
+				"key": -1
+			}
+		],
+		"A6": [
+			{
+				"text": "Sympathize with the homeless.",
+				"key": 1
+			},
+			{
+				"text": "Feel sympathy for those who are worse off than myself.",
+				"key": 1
+			},
+			{
+				"text": "Value cooperation over competition.",
+				"key": 1
+			},
+			{
+				"text": "Suffer from others' sorrows.",
+				"key": 1
+			},
+			{
+				"text": "Am not interested in other people's problems.",
+				"key": -1
+			},
+			{
+				"text": "Tend to dislike soft-hearted people.",
+				"key": -1
+			},
+			{
+				"text": "Believe in an eye for an eye.",
+				"key": -1
+			},
+			{
+				"text": "Try not to think about the needy.",
+				"key": -1
+			},
+			{
+				"text": "Believe people should fend for themselves.",
+				"key": -1
+			},
+			{
+				"text": "Can't stand weak people.",
+				"key": -1
+			}
+		],
+		"C1": [
+			{
+				"text": "Complete tasks successfully.",
+				"key": 1
+			},
+			{
+				"text": "Excel in what I do.",
+				"key": 1
+			},
+			{
+				"text": "Handle tasks smoothly.",
+				"key": 1
+			},
+			{
+				"text": "Am sure of my ground.",
+				"key": 1
+			},
+			{
+				"text": "Come up with good solutions.",
+				"key": 1
+			},
+			{
+				"text": "Know how to get things done.",
+				"key": 1
+			},
+			{
+				"text": "Misjudge situations.",
+				"key": -1
+			},
+			{
+				"text": "Don't understand things.",
+				"key": -1
+			},
+			{
+				"text": "Have little to contribute.",
+				"key": -1
+			},
+			{
+				"text": "Don't see the consequences of things.",
+				"key": -1
+			}
+		],
+		"C2": [
+			{
+				"text": "Like order.",
+				"key": 1
+			},
+			{
+				"text": "Like to tidy up.",
+				"key": 1
+			},
+			{
+				"text": "Want everything to be \"just right.\"",
+				"key": 1
+			},
+			{
+				"text": "Love order and regularity.",
+				"key": 1
+			},
+			{
+				"text": "Do things according to a plan.",
+				"key": 1
+			},
+			{
+				"text": "Often forget to put things back in their proper place.",
+				"key": -1
+			},
+			{
+				"text": "Leave a mess in my room.",
+				"key": -1
+			},
+			{
+				"text": "Leave my belongings around.",
+				"key": -1
+			},
+			{
+				"text": "Am not bothered by messy people.",
+				"key": -1
+			},
+			{
+				"text": "Am not bothered by disorder.",
+				"key": -1
+			}
+		],
+		"C3": [
+			{
+				"text": "Try to follow the rules.",
+				"key": 1
+			},
+			{
+				"text": "Keep my promises.",
+				"key": 1
+			},
+			{
+				"text": "Pay my bills on time.",
+				"key": 1
+			},
+			{
+				"text": "Tell the truth.",
+				"key": 1
+			},
+			{
+				"text": "Listen to my conscience.",
+				"key": 1
+			},
+			{
+				"text": "Break rules.",
+				"key": -1
+			},
+			{
+				"text": "Break my promises.",
+				"key": -1
+			},
+			{
+				"text": "Get others to do my duties.",
+				"key": -1
+			},
+			{
+				"text": "Do the opposite of what is asked.",
+				"key": -1
+			},
+			{
+				"text": "Misrepresent the facts.",
+				"key": -1
+			}
+		],
+		"C4": [
+			{
+				"text": "Go straight for the goal.",
+				"key": 1
+			},
+			{
+				"text": "Work hard.",
+				"key": 1
+			},
+			{
+				"text": "Turn plans into actions.",
+				"key": 1
+			},
+			{
+				"text": "Plunge into tasks with all my heart.",
+				"key": 1
+			},
+			{
+				"text": "Do more than what's expected of me.",
+				"key": 1
+			},
+			{
+				"text": "Set high standards for myself and others.",
+				"key": 1
+			},
+			{
+				"text": "Demand quality.",
+				"key": 1
+			},
+			{
+				"text": "Am not highly motivated to succeed.",
+				"key": -1
+			},
+			{
+				"text": "Do just enough work to get by.",
+				"key": -1
+			},
+			{
+				"text": "Put little time and effort into my work.",
+				"key": -1
+			}
+		],
+		"C5": [
+			{
+				"text": "Get chores done right away.",
+				"key": 1
+			},
+			{
+				"text": "Am always prepared.",
+				"key": 1
+			},
+			{
+				"text": "Start tasks right away.",
+				"key": 1
+			},
+			{
+				"text": "Get to work at once.",
+				"key": 1
+			},
+			{
+				"text": "Carry out my plans.",
+				"key": 1
+			},
+			{
+				"text": "Find it difficult to get down to work.",
+				"key": -1
+			},
+			{
+				"text": "Waste my time.",
+				"key": -1
+			},
+			{
+				"text": "Need a push to get started.",
+				"key": -1
+			},
+			{
+				"text": "Have difficulty starting tasks.",
+				"key": -1
+			},
+			{
+				"text": "Postpone decisions.",
+				"key": -1
+			}
+		],
+		"C6": [
+			{
+				"text": "Avoid mistakes.",
+				"key": 1
+			},
+			{
+				"text": "Choose my words with care.",
+				"key": 1
+			},
+			{
+				"text": "Stick to my chosen path.",
+				"key": 1
+			},
+			{
+				"text": "Jump into things without thinking.",
+				"key": -1
+			},
+			{
+				"text": "Make rash decisions.",
+				"key": -1
+			},
+			{
+				"text": "Like to act on a whim.",
+				"key": -1
+			},
+			{
+				"text": "Rush into things.",
+				"key": -1
+			},
+			{
+				"text": "Do crazy things.",
+				"key": -1
+			},
+			{
+				"text": "Act without thinking.",
+				"key": -1
+			},
+			{
+				"text": "Often make last-minute plans.",
+				"key": -1
+			}
+		]
+	}
+}

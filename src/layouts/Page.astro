@@ -8,7 +8,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import JsonLd from '../components/JsonLd.astro';
-import { breadcrumbList, crumbsFor, faqPage, websiteNode, type FaqPair } from '../lib/schema';
+import { breadcrumbList, crumbsFor, faqPage, organizationNode, websiteNode, type FaqPair } from '../lib/schema';
 
 interface Props {
 	title: string;
@@ -22,9 +22,11 @@ interface Props {
 	faqs?: FaqPair[];
 	/** False for pages that should carry no structured data (404). */
 	structuredData?: boolean;
+	/** Further JSON-LD nodes for this page's @graph, such as an Article. */
+	schema?: Record<string, unknown>[];
 }
 
-const { title, description, ogImage, ogType, breadcrumb, faqs, structuredData = true } = Astro.props;
+const { title, description, ogImage, ogType, breadcrumb, faqs, structuredData = true, schema = [] } = Astro.props;
 const slug = Astro.url.pathname.replace(/^\/|\/$/g, '') || 'home';
 const resolvedOgImage = ogImage === '' ? undefined : (ogImage ?? new URL(`/og/${slug}.png`, Astro.site).href);
 
@@ -32,7 +34,8 @@ const crumbs = crumbsFor(Astro.url.pathname, breadcrumb ?? title.split(':')[0].t
 const schemaNodes = !structuredData
 	? []
 	: [
-			crumbs.length === 1 ? websiteNode() : breadcrumbList(crumbs),
+			...(crumbs.length === 1 ? [organizationNode(), websiteNode()] : [breadcrumbList(crumbs)]),
+			...schema,
 			...(faqs?.length ? [faqPage(faqs)] : []),
 		];
 ---

@@ -1,0 +1,250 @@
+{
+	"id": "scs",
+	"version": 1,
+	"name": "Self-Compassion Scale",
+	"shortName": "SCS",
+	"items_note": "Items, response scale and scoring key copied from the author's information sheet (SCS-information.pdf, saved in docs/sources/neff/), 30 November 2026, in the published order. Scored as the sheet says: the three negative subscales reverse scored, each subscale the mean of its items, and the total the mean of the six subscale means.",
+	"source": {
+		"paper": "Neff, K. D. (2003). Development and validation of a scale to measure self-compassion. Self and Identity, 2(3), 223-250",
+		"doi": "10.1080/15298860309027",
+		"keyUrl": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+		"itemsUrl": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+		"accessed": "2026-11-30"
+	},
+	"licence": {
+		"text": "Free for any use. Kristin Neff's permission letter grants permission to use the Self-Compassion Scale for any purpose whatsoever, with a citation of Neff (2003).",
+		"url": "https://self-compassion.org/wp-content/uploads/2021/03/SCS-information.pdf",
+		"credit": "Self-Compassion Scale, Kristin Neff (2003)"
+	},
+	"instructions": "Please read each statement carefully before answering. For each item, indicate how often you behave in the stated manner, using the following 1-5 scale. Please answer according to what really reflects your experience rather than what you think your experience should be.",
+	"response": {
+		"type": "likert",
+		"points": 5,
+		"labels": [
+			"Almost never",
+			"2",
+			"3",
+			"4",
+			"Almost always"
+		]
+	},
+	"scales": [
+		{
+			"id": "SC",
+			"name": "Self-compassion",
+			"publishedName": "Total self-compassion score",
+			"facets": [
+				"SK",
+				"SJ",
+				"CH",
+				"IS",
+				"MI",
+				"OI"
+			]
+		},
+		{
+			"id": "SK",
+			"name": "Self-kindness",
+			"publishedName": "Self-Kindness",
+			"parent": "SC"
+		},
+		{
+			"id": "SJ",
+			"name": "Less self-judgement",
+			"publishedName": "Self-Judgment (reverse scored)",
+			"parent": "SC"
+		},
+		{
+			"id": "CH",
+			"name": "Common humanity",
+			"publishedName": "Common Humanity",
+			"parent": "SC"
+		},
+		{
+			"id": "IS",
+			"name": "Less isolation",
+			"publishedName": "Isolation (reverse scored)",
+			"parent": "SC"
+		},
+		{
+			"id": "MI",
+			"name": "Mindfulness",
+			"publishedName": "Mindfulness",
+			"parent": "SC"
+		},
+		{
+			"id": "OI",
+			"name": "Less over-identification",
+			"publishedName": "Over-identification (reverse scored)",
+			"parent": "SC"
+		}
+	],
+	"scoring": {
+		"method": "mean",
+		"reverse": "points+1-x",
+		"domain": "mean-of-facets"
+	},
+	"norms": null,
+	"reliability": {
+		"SC": 0.92
+	},
+	"reliabilitySource": "Coefficient alpha for the total from the author's information sheet, which reports the development study (Neff, 2003): .92 for the total, .75 to .81 for the six subscales, and three-week test-retest reliability of .93 for the total and .80 to .88 for the subscales.",
+	"items": [
+		{
+			"n": 1,
+			"text": "I’m disapproving and judgmental about my own flaws and inadequacies.",
+			"scale": "SJ",
+			"key": -1
+		},
+		{
+			"n": 2,
+			"text": "When I’m feeling down I tend to obsess and fixate on everything that’s wrong.",
+			"scale": "OI",
+			"key": -1
+		},
+		{
+			"n": 3,
+			"text": "When things are going badly for me, I see the difficulties as part of life that everyone goes through.",
+			"scale": "CH",
+			"key": 1
+		},
+		{
+			"n": 4,
+			"text": "When I think about my inadequacies, it tends to make me feel more separate and cut off from the rest of the world.",
+			"scale": "IS",
+			"key": -1
+		},
+		{
+			"n": 5,
+			"text": "I try to be loving towards myself when I’m feeling emotional pain.",
+			"scale": "SK",
+			"key": 1
+		},
+		{
+			"n": 6,
+			"text": "When I fail at something important to me I become consumed by feelings of inadequacy.",
+			"scale": "OI",
+			"key": -1
+		},
+		{
+			"n": 7,
+			"text": "When I'm down, I remind myself that there are lots of other people in the world feeling like I am.",
+			"scale": "CH",
+			"key": 1
+		},
+		{
+			"n": 8,
+			"text": "When times are really difficult, I tend to be tough on myself.",
+			"scale": "SJ",
+			"key": -1
+		},
+		{
+			"n": 9,
+			"text": "When something upsets me I try to keep my emotions in balance.",
+			"scale": "MI",
+			"key": 1
+		},
+		{
+			"n": 10,
+			"text": "When I feel inadequate in some way, I try to remind myself that feelings of inadequacy are shared by most people.",
+			"scale": "CH",
+			"key": 1
+		},
+		{
+			"n": 11,
+			"text": "I’m intolerant and impatient towards those aspects of my personality I don't like.",
+			"scale": "SJ",
+			"key": -1
+		},
+		{
+			"n": 12,
+			"text": "When I’m going through a very hard time, I give myself the caring and tenderness I need.",
+			"scale": "SK",
+			"key": 1
+		},
+		{
+			"n": 13,
+			"text": "When I’m feeling down, I tend to feel like most other people are probably happier than I am.",
+			"scale": "IS",
+			"key": -1
+		},
+		{
+			"n": 14,
+			"text": "When something painful happens I try to take a balanced view of the situation.",
+			"scale": "MI",
+			"key": 1
+		},
+		{
+			"n": 15,
+			"text": "I try to see my failings as part of the human condition",
+			"scale": "CH",
+			"key": 1
+		},
+		{
+			"n": 16,
+			"text": "When I see aspects of myself that I don’t like, I get down on myself.",
+			"scale": "SJ",
+			"key": -1
+		},
+		{
+			"n": 17,
+			"text": "When I fail at something important to me I try to keep things in perspective.",
+			"scale": "MI",
+			"key": 1
+		},
+		{
+			"n": 18,
+			"text": "When I’m really struggling, I tend to feel like other people must be having an easier time of it.",
+			"scale": "IS",
+			"key": -1
+		},
+		{
+			"n": 19,
+			"text": "I’m kind to myself when I’m experiencing suffering.",
+			"scale": "SK",
+			"key": 1
+		},
+		{
+			"n": 20,
+			"text": "When something upsets me I get carried away with my feelings.",
+			"scale": "OI",
+			"key": -1
+		},
+		{
+			"n": 21,
+			"text": "I can be a bit cold-hearted towards myself when I'm experiencing suffering.",
+			"scale": "SJ",
+			"key": -1
+		},
+		{
+			"n": 22,
+			"text": "When I'm feeling down I try to approach my feelings with curiosity and openness.",
+			"scale": "MI",
+			"key": 1
+		},
+		{
+			"n": 23,
+			"text": "I’m tolerant of my own flaws and inadequacies.",
+			"scale": "SK",
+			"key": 1
+		},
+		{
+			"n": 24,
+			"text": "When something painful happens I tend to blow the incident out of proportion.",
+			"scale": "OI",
+			"key": -1
+		},
+		{
+			"n": 25,
+			"text": "When I fail at something that's important to me, I tend to feel alone in my failure.",
+			"scale": "IS",
+			"key": -1
+		},
+		{
+			"n": 26,
+			"text": "I try to be understanding and patient towards those aspects of my personality I don't like.",
+			"scale": "SK",
+			"key": 1
+		}
+	]
+}

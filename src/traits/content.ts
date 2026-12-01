@@ -42,6 +42,12 @@ export interface TraitContent {
 	facetsHeading?: string;
 	/** The scale's items (facet pages): the statement as the instrument words it, a plain line on what it is getting at, and whether agreeing lowers the score. */
 	items?: { text: string; line: string; reversed: boolean }[];
+	/** Facet pages: the other statements of the longer IPIP-NEO-300 scale, worded as its key gives them. */
+	moreItems?: { text: string; reversed: boolean }[];
+	/** One sentence with one link, shown under the high and low paragraphs (a guide that covers the high end in depth). */
+	highLink?: { before: string; label: string; href: string; after: string };
+	/** One sentence with one link, shown under the low paragraph (a guide that covers the low end in depth). */
+	lowLink?: { before: string; label: string; href: string; after: string };
 	/** What the research says it predicts, each with its citation. */
 	predicts: { text: string; cite: Citation }[];
 	/** One sentence with one link, shown under the facet list. */

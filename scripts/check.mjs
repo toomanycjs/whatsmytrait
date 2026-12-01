@@ -27,7 +27,9 @@ const BANNED = [
 ];
 // The adjective in the patience test's question is not the clinical noun.
 // "clinical sites" is the owner's own wording on the About page.
-const ALLOWED_PHRASES = ['not a diagnosis', 'never diagnose', 'does not diagnose', 'do not diagnose', 'never diagnoses', 'how patient', 'patient person', 'more patient', 'less patient', 'clinical sites'];
+// The two source citations below name their journal and paper as published
+// (docs/decisions/0006-wellbeing-and-new-ipip-tests.md); the words stay banned in copy.
+const ALLOWED_PHRASES = ['clinical psychology & psychotherapy', 'assessment of personality disorder: introducing the cat-pd project', 'not a diagnosis', 'never diagnose', 'does not diagnose', 'do not diagnose', 'never diagnoses', 'how patient', 'patient person', 'more patient', 'less patient', 'clinical sites'];
 // Published scale names inside an approved instrument's data file. The
 // IPIP-NEO-120 is an approved inventory and names two of its thirty facets
 // Anxiety and Depression; they are trait facets of Neuroticism, kept as the

@@ -48,16 +48,24 @@ export function faqPage(faqs: FaqPair[]): Node {
 }
 
 const publisher = { '@type': 'Organization', '@id': `${SITE_URL}/#publisher`, name: SITE_TITLE, url: `${SITE_URL}/` };
+/** How people type the name in search. */
+const ALTERNATE_NAME = 'WhatsMyTrait';
+
+/** The full Organization node, output once on the homepage; other pages refer to it by @id. */
+export function organizationNode(): Node {
+	return { ...publisher, alternateName: ALTERNATE_NAME, logo: `${SITE_URL}/favicon.svg`, description: SITE_DESCRIPTION };
+}
 
 export function websiteNode(): Node {
 	return {
 		'@type': 'WebSite',
 		'@id': `${SITE_URL}/#website`,
 		name: SITE_TITLE,
+		alternateName: ALTERNATE_NAME,
 		url: `${SITE_URL}/`,
 		description: SITE_DESCRIPTION,
 		inLanguage: 'en-GB',
-		publisher,
+		publisher: { '@id': publisher['@id'] },
 	};
 }
 
@@ -70,7 +78,7 @@ export interface ArticleInput {
 	image: string;
 }
 
-/** Guides and compare pages are Articles. */
+/** Guides, compare pages and trait pages are Articles. */
 export function articleNode(a: ArticleInput): Node {
 	return {
 		'@type': 'Article',

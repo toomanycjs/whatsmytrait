@@ -208,7 +208,7 @@ const clientJson = JSON.stringify(clientData).replace(/</g, '\\u003c');
 							<h3 id={`scale-${d.id.toLowerCase()}`}>{name}</h3>
 							<p><strong>High.</strong> {c.high}</p>
 							<p><strong>Low.</strong> {c.low}</p>
-							{c.traitPath && <p><a href={c.traitPath}>More about {name.toLowerCase()}</a></p>}
+							{c.traitPath && <p><a href={c.traitPath}>{c.traitLink ?? `More about ${name.toLowerCase()}`}</a></p>}
 						</Fragment>
 					);
 				})}

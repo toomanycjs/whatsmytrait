@@ -347,7 +347,7 @@ export function mountTest() {
 		whenEl.textContent = `Saved on this device, ${formatDate(entry.date)}`;
 		noteEl.textContent = prefix + (hasNorms()
 			? `${data.name}, compared with ${norms!.groups[group].n.toLocaleString('en-GB')} people (${norms!.groups[group].label.toLowerCase()}). Curve height shows how common each score is.`
-			: `${data.name}. No norm sample is published for this test, so there is no percentile: the marker shows your raw score against the possible range, where the left end is disagreeing with every statement and the right end agreeing with every one, and the middle is neither on balance.`);
+			: `${data.name}. No norm sample is published for this test, so there is no percentile: the marker shows your raw score against the possible range, from the lowest possible score at the left end to the highest at the right.`);
 		resultsEl.hidden = false;
 	}
 
@@ -368,7 +368,8 @@ export function mountTest() {
 		if (unanswered(instrument, responses).length) { validateScreen(); return; }
 		const r = score(instrument, responses);
 		const subscores: Record<string, number> = {};
-		for (const [id, s] of Object.entries(r.scales)) subscores[id] = s.raw;
+		// Mean-scored scales give long fractions; two decimal places are plenty for a 1 to 5 or 1 to 7 score.
+		for (const [id, s] of Object.entries(r.scales)) subscores[id] = Math.round(s.raw * 100) / 100;
 		const summary = instrument.scales.filter((s) => !s.parent).map((s) => {
 			const p = pct(s.id, subscores[s.id]);
 			return `${data.names[s.id] ?? s.name} ${subscores[s.id]}${p === null ? '' : ` (${ordinal(p)} percentile)`}`;

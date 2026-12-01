@@ -1,0 +1,59 @@
+---
+// A percentile from any test, read as people in a hundred. The reader types a
+// percentile; the sentence and the hundred dots update. Static at the 72nd
+// before the script runs. Nothing is sent anywhere.
+interface Props {
+	/** Percentile shown before the reader types one. */
+	start?: number;
+}
+const { start = 72 } = Astro.props;
+const below = (p: number) => `${p} in every 100 people in the comparison sample scored below you, and ${100 - p} scored higher.`;
+const suffix = (p: number) => (p % 100 >= 11 && p % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][p % 10] ?? 'th');
+---
+
+<div class="pct" data-pct>
+	<label class="pct-label" for="pct-input">Your percentile, from this site or any other test</label>
+	<div class="pct-row">
+		<input id="pct-input" class="pct-input" type="number" inputmode="numeric" min="1" max="99" step="1" value={start} data-pct-input aria-describedby="pct-out" />
+		<span class="pct-suffix" data-pct-suffix>{suffix(start)} percentile</span>
+	</div>
+	<p class="pct-out" id="pct-out" aria-live="polite" data-pct-out>{below(start)}</p>
+	<div class="pct-grid" aria-hidden="true" data-pct-grid>
+		{Array.from({ length: 100 }, (_, i) => <span class={i < start ? 'on' : ''}></span>)}
+	</div>
+	<p class="small quiet">Each dot is one person in a hundred. Filled dots scored below you. A percentile is only as good as the sample behind it, so check who the test compared you with.</p>
+</div>
+
+<style>
+	.pct { margin: var(--s4) 0 var(--s5); padding: var(--s4); background: var(--panel); border-radius: 4px; max-width: var(--measure); }
+	.pct-label { display: block; font-size: var(--small); color: var(--quiet); margin-bottom: var(--s2); }
+	.pct-row { display: flex; align-items: baseline; gap: var(--s2); }
+	.pct-input { width: 5ch; padding: var(--s1) var(--s2); border: 1px solid var(--ink); border-radius: 3px; background: var(--page); color: var(--ink); font-variant-numeric: tabular-nums; }
+	.pct-input:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+	.pct-out { margin: var(--s3) 0; }
+	.pct-grid { display: grid; grid-template-columns: repeat(20, 1fr); gap: 4px; max-width: 26rem; margin: 0 0 var(--s3); }
+	.pct-grid span { aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--hair); background: var(--page); }
+	.pct-grid span.on { background: var(--marker); border-color: var(--ink); }
+	@media (max-width: 600px) { .pct-grid { grid-template-columns: repeat(10, 1fr); max-width: 16rem; } }
+</style>
+
+<script>
+	for (const root of document.querySelectorAll<HTMLElement>('[data-pct]')) {
+		const input = root.querySelector<HTMLInputElement>('[data-pct-input]')!;
+		const out = root.querySelector<HTMLElement>('[data-pct-out]')!;
+		const suffixEl = root.querySelector<HTMLElement>('[data-pct-suffix]')!;
+		const suffix = (p: number) => (p % 100 >= 11 && p % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][p % 10] ?? 'th');
+		const dots = Array.from(root.querySelectorAll<HTMLElement>('[data-pct-grid] span'));
+		const update = () => {
+			const v = Math.round(Number(input.value));
+			if (!Number.isFinite(v) || v < 1 || v > 99) {
+				out.textContent = 'Type a whole number from 1 to 99. Tests do not report a 0th or a 100th percentile.';
+				return;
+			}
+			out.textContent = `${v} in every 100 people in the comparison sample scored below you, and ${100 - v} scored higher.`;
+			suffixEl.textContent = `${suffix(v)} percentile`;
+			dots.forEach((d, i) => d.classList.toggle('on', i < v));
+		};
+		input.addEventListener('input', update);
+	}
+</script>

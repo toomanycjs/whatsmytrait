@@ -107,6 +107,10 @@ label.cell:focus-within, label.check:focus-within { outline: 3px solid var(--ink
 .statements { list-style: none; padding: 0; }
 .statements li { margin: 0 0 var(--s3); }
 .statements li > * { display: block; }
+.topics h3:first-child { margin-top: 0; }
+.topic-list { columns: 2 16rem; column-gap: var(--s5); }
+.topic-list li { break-inside: avoid; }
+.statement-list .statements-group { margin: var(--s5) 0 0; padding-top: var(--s4); border-top: 1px solid var(--hair); font-size: var(--small); color: var(--quiet); }
 .page-meta { font-size: var(--small); color: var(--quiet); }
 .page-meta p { margin: 0 0 var(--s1); }
 .page-meta a { color: inherit; }

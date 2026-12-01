@@ -11,7 +11,7 @@ related:
     title: Introvert, extrovert, ambivert
     note: Why there is no line.
   - href: /tests/introvert-or-extrovert/
-    title: Introvert or extrovert?
+    title: Introvert, extrovert or ambivert?
     note: Twenty items, three minutes.
   - href: /careers/
     title: The six interest types and UK jobs

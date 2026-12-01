@@ -40,7 +40,7 @@ const { content } = Astro.props;
 
 	<section class="section">
 		<div class="wrap row">
-			<div class="aside"><h2>Twenty UK jobs</h2><p>Each links to its National Careers Service profile, with pay, hours and routes in.</p></div>
+			<div class="aside"><h2>Twenty UK jobs</h2><p>Each links to its National Careers Service profile, with pay, hours and routes in.</p><p><a href={`/careers/codes/${content.code.toLowerCase()}/`}>All {content.name.toLowerCase()} jobs by Holland code</a></p></div>
 			<div class="main wide">
 				<div class="table-scroll"><table class="jobs">
 					<thead><tr><th>UK job title</th><th>Mapped from the O*NET occupation</th></tr></thead>

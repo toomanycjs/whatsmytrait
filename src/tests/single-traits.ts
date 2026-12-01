@@ -10,21 +10,24 @@ const hexacoAlpha = (a: string) => `The IPIP comparison table for the IPIP-HEXAC
 export const introvertOrExtrovert = singleTrait({
 	instrument: 'ipip-extraversion-20',
 	slug: 'introvert-or-extrovert',
-	seeAlso: [{ before: 'Introversion is not shyness: feeling uneasy with people you do not know is a separate tendency, measured by the ', label: 'shyness test', href: '/tests/shyness/', after: '.' }],
+	seeAlso: [
+		{ before: 'Most people land in the middle, the range often called ambivert. Where the lines fall, and why there are no hard ones, is in ', label: 'introvert, extrovert, ambivert: where is the line?', href: '/guides/introvert-extrovert-ambivert/', after: '' },
+		{ before: 'Introversion is not shyness: feeling uneasy with people you do not know is a separate tendency, measured by the ', label: 'shyness test', href: '/tests/shyness/', after: '.' },
+	],
 	minutes: 2,
 	guide: { href: '/guides/introversion-is-not-shyness/', title: 'Is introversion the same as shyness?', note: 'The guide written for this test.' },
-	title: 'Introvert or extrovert? A free 20-item test, 2 minutes',
-	description: 'Am I an introvert or an extrovert? Twenty public-domain statements scored on your device in two minutes, with the result shown on a strip.',
-	question: 'Introvert or extrovert?',
+	title: 'Introvert, extrovert or ambivert? A free 2-minute test',
+	description: 'Are you an introvert, an extrovert or an ambivert? Twenty public-domain statements scored on your device in two minutes, with the result shown on a strip.',
+	question: 'Introvert, extrovert or ambivert?',
 	subtitle: 'IPIP Extraversion scale, 20 items, 2 minutes',
-	breadcrumb: 'Introvert or extrovert',
+	breadcrumb: 'Introvert, extrovert or ambivert',
 	traitPath: '/traits/extraversion/',
 	traitTitle: 'Extraversion explained',
 	scale: {
 		name: 'Extraversion',
 		means: {
 			low: 'You sit at the introvert end: you tend to keep to yourself and find quiet company easier than a crowd.',
-			mid: 'You sit in the middle, where most people are: sociable in some settings, reserved in others.',
+			mid: 'You sit in the middle, the range often called ambivert, where most people are: sociable in some settings, reserved in others.',
 			high: 'You sit at the extrovert end: you tend to seek company, conversation and attention.',
 		},
 		high: 'People who score high say they are the life of the party, make friends easily, start conversations, feel at ease with people and know how to captivate them. In daily life that shows as a wide circle, a liking for busy rooms, speaking before thinking and little hesitation in taking charge. Extroversion is a preference for stimulation and company; it is not a measure of social skill, warmth or how much people like you.',
@@ -274,6 +277,7 @@ export const trust = singleTrait({
 export const emotionalStability = singleTrait({
 	instrument: 'ipip-emotional-stability-20',
 	slug: 'emotional-stability',
+	seeAlso: [{ before: 'Going over the past and worrying about what is next are scored separately by the ', label: 'overthinking test', href: '/tests/overthinking/', after: '.' }],
 	minutes: 3,
 	guide: { href: '/guides/emotional-stability-explained/', title: 'What is emotional stability?', note: 'The guide written for this test.' },
 	title: 'How emotionally stable am I? A free 20-item test',

@@ -5,6 +5,7 @@ import { CITE } from './citations';
 export const FACETS_N: FacetSpec[] = [
 	{
 		id: 'N1', name: 'Worry', publishedName: 'Anxiety', domain: 'N',
+		seeAlso: [{ before: 'The ten-item version of this facet, with a scale for dwelling on the past beside it, is the ', label: 'overthinking test', href: '/tests/overthinking/', after: '.' }],
 		summary: 'The first facet of neuroticism is how readily worry and apprehension arise: whether a person tends to fear the worst, to feel stressed by ordinary pressures and to carry a list of things that might go wrong. It is a tendency everyone has in some degree, and most people sit in the middle of the range.',
 		notMean: [
 			'A high score is not a diagnosis, and the scale does not test for any condition. It records how often a person says they worry and feel under stress, compared with a large sample of other people, and nothing more. Many high scorers are careful planners whose worry does useful work.',

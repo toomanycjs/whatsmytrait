@@ -58,6 +58,12 @@ export interface Scoring {
 	method: 'sum' | 'mean';
 	/** How a reverse-keyed response x is scored; the only supported rule. */
 	reverse: 'points+1-x';
+	/**
+	 * How a domain made of facets is scored with the mean method: the mean of
+	 * all its items (the default), or the mean of its facet means, as the
+	 * Self-Compassion Scale's key specifies.
+	 */
+	domain?: 'mean-of-items' | 'mean-of-facets';
 }
 
 export interface NormsRef {

@@ -47,6 +47,14 @@ const COUNTS: Record<string, [string, number, number][]> = {
 	'ipip-courage': [['T', 6, 4]],
 	'ipip-emotional-stability-20': [['T', 5, 15]],
 	'ipip-extraversion-20': [['T', 10, 10]],
+	scs: [['SK', 5, 0], ['SJ', 0, 5], ['CH', 4, 0], ['IS', 0, 4], ['MI', 4, 0], ['OI', 0, 4]],
+	'scs-sf': [['T', 6, 6]],
+	swls: [['T', 5, 0]],
+	flourishing: [['T', 8, 0]],
+	'ipip-overthinking': [['DW', 6, 0], ['WO', 5, 5]],
+	'ipip-dark-traits': [['MA', 5, 1], ['GR', 7, 0], ['CA', 6, 1]],
+	'ipip-relationship-insecurity': [['T', 5, 2]],
+	'ipip-risk-taking': [['DT', 8, 2], ['IT', 10, 0], ['CT', 5, 5]],
 	'onet-ip-short': [['R', 10, 0], ['I', 10, 0], ['A', 10, 0], ['S', 10, 0], ['E', 10, 0], ['C', 10, 0]],
 };
 

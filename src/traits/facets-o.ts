@@ -5,6 +5,7 @@ import { CITE } from './citations';
 export const FACETS_O: FacetSpec[] = [
 	{
 		id: 'O1', name: 'Imagination', domain: 'O',
+		description: 'Imagination is the facet of openness about fantasy and daydreaming. What ‘Enjoy wild flights of fantasy’ and the other test statements mean, and what high and low scores look like.',
 		summary: 'The first facet of openness is how much a person lives in fantasy and daydream rather than only in the concrete present: having a vivid imagination, enjoying flights of fancy, and getting lost in thought. It is the inward, make-believe side of openness.',
 		notMean: [
 			'A high score is not creativity in the sense of making things, and it is not intelligence. Imagining is an activity people enjoy; whether it produces anything depends on other traits, above all conscientiousness. Nor does a high score mean being unrealistic about life.',
@@ -26,6 +27,7 @@ export const FACETS_O: FacetSpec[] = [
 	},
 	{
 		id: 'O2', name: 'Artistic interests', domain: 'O',
+		description: 'Artistic interests is the facet of openness about art, music and natural beauty. What each test statement means, which ones run in reverse, and what high and low scores look like.',
 		summary: 'The second facet of openness is liking for art, music, poetry and beauty: believing that art matters, noticing beauty where others do not, and enjoying galleries and verse. It is a facet of appreciation, not of talent, and people high on it are as often audiences as makers.',
 		notMean: [
 			'A high score is not artistic ability, and a low score is not philistinism. The facet records how much a person values and notices art and beauty; whether they can draw or play is another matter, and so is whether they are cultured in any snobbish sense.',
@@ -68,6 +70,7 @@ export const FACETS_O: FacetSpec[] = [
 	},
 	{
 		id: 'O4', name: 'Adventurousness', domain: 'O',
+		seeAlso: [{ before: 'Facing risk with confidence after weighing it up is one of three kinds of thrill-seeking in the ', label: 'risk taker test', href: '/tests/risk-taker/', after: '.' }],
 		summary: 'The fourth facet of openness is preference for variety and new experiences over routine: wanting to try new foods, places and ways of doing things rather than sticking with what is known. It is openness in action, where imagination is openness in thought.',
 		notMean: [
 			'It is not excitement-seeking, which is about thrills and risk and belongs to extraversion. Adventurousness is about novelty: a new recipe, a different route, an unfamiliar country. The two go together often but not always.',

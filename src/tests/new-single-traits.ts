@@ -96,6 +96,7 @@ export const leadership = singleTrait({
 	],
 	faqs: [
 		{ q: 'Does this tell me my leadership style?', a: 'No. It measures one tendency: how readily you take on bringing a group together and leading it fairly. It does not sort people into styles such as democratic or directive, and it says nothing about how effective a leader you would be in a particular job.' },
+		{ q: 'How do leadership styles relate to the Big Five?', a: 'Only loosely. Research on transformational leadership, the style that inspires and develops people, found extraversion was its strongest and most consistent correlate, but the links between all five traits and leadership style were weak (Bono and Judge, 2004). Personality shapes how readily someone leads more than which style they end up using.' },
 		{ q: 'Do extraverts make better leaders?', a: 'Extraverts are more likely to end up leading. A review of the research found extraversion was the trait most closely related to leadership, more to who emerges as a leader in a group than to who leads well (Judge and colleagues, 2002). Many effective leaders are introverts.' },
 	],
 });
@@ -229,7 +230,7 @@ export const selfMonitoring = singleTrait({
 	testRetest: escsAlpha('.82'),
 	related: [
 		{ href: '/traits/extraversion/', title: 'Extraversion', note: 'The broad trait it overlaps with.' },
-		{ href: '/tests/introvert-or-extrovert/', title: 'Introvert or extrovert?', note: 'Twenty statements on the one scale everyone asks about.' },
+		{ href: '/tests/introvert-or-extrovert/', title: 'Introvert, extrovert or ambivert?', note: 'Twenty statements on the one scale everyone asks about.' },
 		{ href: '/for-teachers-and-researchers/', title: 'For students, teachers and researchers', note: 'Printable instruments, scoring keys and licences.' },
 	],
 	faqs: [
@@ -275,7 +276,7 @@ export const shyness = singleTrait({
 	testRetest: 'The IPIP comparison table gives coefficient alpha of .86 for this scale, from 501 adults in the Eugene-Springfield Community Sample, and a correlation of .81 with the published inventory scale it was built to match, shyness with strangers. There is no test-retest figure. Scores are fairly stable over weeks; a change of a few points between attempts is usual.',
 	related: [
 		{ href: '/guides/introversion-is-not-shyness/', title: 'Is introversion the same as shyness?', note: 'Why the two are different.' },
-		{ href: '/tests/introvert-or-extrovert/', title: 'Introvert or extrovert?', note: 'Twenty statements on the one scale everyone asks about.' },
+		{ href: '/tests/introvert-or-extrovert/', title: 'Introvert, extrovert or ambivert?', note: 'Twenty statements on the one scale everyone asks about.' },
 		{ href: '/traits/self-consciousness/', title: 'Self-consciousness', note: 'The neuroticism facet about feeling awkward and watched.' },
 	],
 	faqs: [

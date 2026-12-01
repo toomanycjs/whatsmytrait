@@ -1,0 +1,8 @@
+Scale of Positive and Negative Experience (SPANE)
+© Copyright by Ed Diener and Robert Biswas-Diener, January 2009.
+Please think about what you have been doing and experiencing during the past four weeks. Then report how much you experienced each of the following feelings, using the scale below. For each item, select a number from 1 to 5, and indicate that number on your response sheet.
+1. Very Rarely or Never 2. Rarely 3. Sometimes 4. Often 5. Very Often or Always
+Positive Negative Good Bad Pleasant Unpleasant Happy Sad Afraid Joyful Angry Contented
+Scoring: The measure can be used to derive an overall affect balance score, but can also be divided into positive and negative feelings scales. Positive Feelings (SPANE-P): Add the scores, varying from 1 to 5, for the six items: positive, good, pleasant, happy, joyful, and contented. The score can vary from 6 (lowest possible) to 30 (highest positive feelings score). Negative Feelings (SPANE-N): Add the scores, varying from 1 to 5, for the six items: negative, bad, unpleasant, sad, afraid, and angry. The score can vary from 6 (lowest possible) to 30 (highest negative feelings score). Affect Balance (SPANE-B): The negative feelings score is subtracted from the positive feelings score, and the resultant difference score can vary from -24 (unhappiest possible) to 24 (highest affect balance possible). A respondent with a very high score of 24 reports that she or he rarely or never experiences any of the negative feelings, and very often or always has all of the positive feelings.
+
+

@@ -89,6 +89,8 @@ export function loadInstrument(data: unknown): Instrument {
 	const scoring = data.scoring;
 	if (!isRecord(scoring) || (scoring.method !== 'sum' && scoring.method !== 'mean')) fail(id, 'scoring.method must be sum or mean');
 	if (scoring.reverse !== 'points+1-x') fail(id, 'scoring.reverse must be points+1-x');
+	if (scoring.domain !== undefined && scoring.domain !== 'mean-of-items' && scoring.domain !== 'mean-of-facets') fail(id, 'scoring.domain must be mean-of-items or mean-of-facets');
+	if (scoring.domain === 'mean-of-facets' && scoring.method !== 'mean') fail(id, 'scoring.domain mean-of-facets needs the mean method');
 
 	let norms: Instrument['norms'] = null;
 	if (data.norms !== null && data.norms !== undefined) {
@@ -124,7 +126,7 @@ export function loadInstrument(data: unknown): Instrument {
 		response: { type: response.type, points: points as number, labels: response.labels as string[], ...(response.highFirst ? { highFirst: true } : {}) },
 		scales,
 		items,
-		scoring: { method: scoring.method, reverse: 'points+1-x' },
+		scoring: { method: scoring.method, reverse: 'points+1-x', ...(scoring.domain === 'mean-of-facets' ? { domain: 'mean-of-facets' as const } : {}) },
 		norms,
 	};
 	if (isString(data.shortName)) instrument.shortName = data.shortName;

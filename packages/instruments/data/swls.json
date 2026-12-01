@@ -1,0 +1,81 @@
+{
+	"id": "swls",
+	"version": 1,
+	"name": "Satisfaction With Life Scale",
+	"shortName": "SWLS",
+	"items_note": "Items, instructions and the 1 to 7 response scale copied from the English form on Ed Diener's page (SWLS_English.doc, saved with a text extract in docs/sources/diener/), 30 November 2026. The form lists the options from 7 down to 1; the site shows them from 1 up to 7, with the same numbers and labels.",
+	"source": {
+		"paper": "Diener, E., Emmons, R. A., Larsen, R. J., & Griffin, S. (1985). The Satisfaction With Life Scale. Journal of Personality Assessment, 49(1), 71-75",
+		"doi": "10.1207/s15327752jpa4901_13",
+		"keyUrl": "https://labs.psychology.illinois.edu/~ediener/SWLS.html",
+		"itemsUrl": "https://labs.psychology.illinois.edu/~ediener/Documents/SWLS_English.doc",
+		"accessed": "2026-11-30"
+	},
+	"licence": {
+		"text": "Free to use without permission or charge, as long as credit is given to the authors of the scale, Ed Diener, Robert A. Emmons, Randy J. Larsen and Sharon Griffin, as noted in the 1985 article.",
+		"url": "https://labs.psychology.illinois.edu/~ediener/SWLS.html",
+		"credit": "Satisfaction With Life Scale, Ed Diener, Robert A. Emmons, Randy J. Larsen and Sharon Griffin (1985)"
+	},
+	"instructions": "Below are five statements that you may agree or disagree with. Using the 1 - 7 scale below, indicate your agreement with each item by placing the appropriate number on the line preceding that item. Please be open and honest in your responding.",
+	"response": {
+		"type": "likert",
+		"points": 7,
+		"labels": [
+			"Strongly disagree",
+			"Disagree",
+			"Slightly disagree",
+			"Neither agree nor disagree",
+			"Slightly agree",
+			"Agree",
+			"Strongly agree"
+		]
+	},
+	"scales": [
+		{
+			"id": "T",
+			"name": "Life satisfaction",
+			"publishedName": "Satisfaction With Life Scale total"
+		}
+	],
+	"scoring": {
+		"method": "sum",
+		"reverse": "points+1-x"
+	},
+	"norms": null,
+	"reliability": {
+		"T": 0.87
+	},
+	"reliabilitySource": "Coefficient alpha of .87 and two-month test-retest reliability of .82 from Diener, Emmons, Larsen and Griffin (1985), as reported by later reviews of the scale; the 1985 paper itself was not reachable to check.",
+	"items": [
+		{
+			"n": 1,
+			"text": "In most ways my life is close to my ideal.",
+			"scale": "T",
+			"key": 1
+		},
+		{
+			"n": 2,
+			"text": "The conditions of my life are excellent.",
+			"scale": "T",
+			"key": 1
+		},
+		{
+			"n": 3,
+			"text": "I am satisfied with my life.",
+			"scale": "T",
+			"key": 1
+		},
+		{
+			"n": 4,
+			"text": "So far I have gotten the important things I want in life.",
+			"scale": "T",
+			"key": 1
+		},
+		{
+			"n": 5,
+			"text": "If I could live my life over, I would change almost nothing.",
+			"scale": "T",
+			"key": 1
+		}
+	]
+}

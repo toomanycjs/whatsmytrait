@@ -10,8 +10,26 @@
 	},
 	"/careers/codes/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-03"
+		"updated": "2026-11-30"
 	},
+	"/careers/codes/a/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/c/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ce/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ci/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/cr/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/cs/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/e/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ec/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/i/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ic/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ir/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/is/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/r/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/rc/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/ri/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/s/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/sc/": { "published": "2026-11-30", "updated": "2026-11-30" },
+	"/careers/codes/si/": { "published": "2026-11-30", "updated": "2026-11-30" },
 	"/careers/conventional/": {
 		"published": "2026-11-03",
 		"updated": "2026-11-03"
@@ -114,11 +132,43 @@
 	},
 	"/tests/introvert-or-extrovert/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
 	},
 	"/tests/leadership/": {
 		"published": "2026-11-10",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
+	},
+	"/tests/life-satisfaction/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/flourishing/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/self-compassion/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/self-compassion/short/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/overthinking/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/dark-traits/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/relationship-insecurity/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
+	},
+	"/tests/risk-taker/": {
+		"published": "2026-11-30",
+		"updated": "2026-11-30"
 	},
 	"/tests/locus-of-control/": {
 		"published": "2026-11-10",
@@ -174,43 +224,43 @@
 	},
 	"/traits/achievement-striving/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/activity-level/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/adventurousness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/agreeableness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-16"
+		"updated": "2026-11-30"
 	},
 	"/traits/altruism/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/anger/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/artistic-interests/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/assertiveness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
 	},
 	"/traits/cautiousness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/cheerfulness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
 	},
 	"/traits/conscientiousness/": {
 		"published": "2026-11-03",
@@ -218,19 +268,19 @@
 	},
 	"/traits/cooperation/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/dutifulness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/emotionality/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/excitement-seeking/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/extraversion/": {
 		"published": "2026-11-03",
@@ -238,39 +288,39 @@
 	},
 	"/traits/friendliness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/gregariousness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/imagination/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/immoderation/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/intellect/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-24"
+		"updated": "2026-11-30"
 	},
 	"/traits/liberalism/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/low-mood/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/modesty/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/morality/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/neuroticism/": {
 		"published": "2026-11-03",
@@ -282,34 +332,34 @@
 	},
 	"/traits/orderliness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
 	},
 	"/traits/self-consciousness/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/self-discipline/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/self-efficacy/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-26"
+		"updated": "2026-11-30"
 	},
 	"/traits/sympathy/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-10"
+		"updated": "2026-11-30"
 	},
 	"/traits/trust/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/vulnerability/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	},
 	"/traits/worry/": {
 		"published": "2026-11-03",
-		"updated": "2026-11-08"
+		"updated": "2026-11-30"
 	}
 }

@@ -17,6 +17,8 @@ export const extraversion: TraitContent = {
 	],
 	high: 'People high on extraversion say they make friends easily, love large parties, take charge, are always on the go, seek adventure and radiate joy. In daily life that shows as a wide circle, a liking for doing things with others, speaking before thinking, and energy that rises in a busy room and falls when alone for long.',
 	low: 'People low on extraversion say they prefer to be alone, avoid crowds, wait for others to lead the way, like to take it easy and keep others at a distance. In daily life that shows as a small circle of close friends, time alone to recover from social effort, careful speech, and no wish to be the centre of attention.',
+	highLink: { before: 'The high end has a guide of its own: ', label: 'high extraversion, what it means, signs and examples', href: '/guides/high-extraversion-meaning/', after: '.' },
+	lowLink: { before: 'The low end has a guide of its own: ', label: 'low extraversion, what it means, signs and examples', href: '/guides/low-extraversion-meaning/', after: '.' },
 	facets: [
 		{ name: 'Friendliness', line: 'warmth and ease with other people.', href: '/traits/friendliness/' },
 		{ name: 'Gregariousness', line: 'liking for crowds and company.', href: '/traits/gregariousness/' },
