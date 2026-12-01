@@ -22,4 +22,4 @@ This differs from 0005 in one way: 0005 left obstetricians, urologists and ophth
 
 The occupation codes are O*NET OnLine content, licensed CC BY 4.0 (saved at `docs/sources/onet/license_onetonline.html`; its data comes from the O*NET 31.0 Database, licence saved at `docs/sources/onet/license_db.html`). The Career Exploration Tools licence in `docs/sources/onet/license_tools.html` (CC BY-ND 4.0) covers the Interest Profiler itself, not occupation data, and says so. Because the UK mapping is a change, the new pages carry O*NET OnLine's credit for modified information, naming What's My Trait and the change, with links to O*NET OnLine and the CC BY 4.0 licence.
 
-The existing careers pages (`/careers/`, `/careers/codes/` and the six type pages) credit their occupation data under the Career Exploration Tools CC BY-ND 4.0 line. That is left as it is here and noted as a follow-up.
+The existing careers pages (`/careers/`, `/careers/codes/` and the six type pages) credited their occupation data under the Career Exploration Tools CC BY-ND 4.0 line. On 1 December 2026 they were switched to the same O*NET OnLine CC BY 4.0 credit (`src/components/OnetOnlineCredit.astro`).

@@ -167,3 +167,7 @@ Changed: /careers/codes/ gains a "Job lists by code" section and, under each of 
 Not done: the existing careers pages still credit occupation data under the Career Exploration Tools CC BY-ND 4.0 line rather than O*NET OnLine's CC BY 4.0 line (noted in 0007 as a follow-up).
 
 Searches targeted: holland code jobs, holland code careers, types of investigative jobs, research professions, IR holland code jobs, investigative careers list.
+
+## 1 December 2026: O*NET credit on the careers pages
+
+Changed: /careers/, /careers/codes/ and the six type pages now credit their occupation data to O*NET OnLine under CC BY 4.0, with the licence's wording for modified information, as the Holland code job lists already do. They previously used the Career Exploration Tools CC BY-ND 4.0 line, which covers the Interest Profiler itself, not occupation data (docs/decisions/0007-holland-code-job-lists.md).

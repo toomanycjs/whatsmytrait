@@ -6,7 +6,8 @@
 import Page from './Page.astro';
 import PageMeta from '../components/PageMeta.astro';
 import RelatedGuides from '../components/RelatedGuides.astro';
-import { NCS, ONET_CREDIT, type CareerTypeContent } from '../careers/content';
+import { NCS, type CareerTypeContent } from '../careers/content';
+import OnetOnlineCredit from '../components/OnetOnlineCredit.astro';
 
 interface Props {
 	content: CareerTypeContent;
@@ -69,7 +70,7 @@ const { content } = Astro.props;
 			<div class="aside"><h2>Sources and licence</h2></div>
 			<div class="main">
 				<p>Interest types from Holland's RIASEC model as used by the O*NET Interest Profiler; UK job titles mapped by hand from O*NET occupations with this type as the first letter of their interest code, and linked to the National Careers Service (Department for Education) job profiles.</p>
-				<p data-licence-line>{ONET_CREDIT} <a href="https://www.onetcenter.org/license_tools.html" rel="noopener">O*NET Career Exploration Tools licence</a>.</p>
+				<OnetOnlineCredit />
 			</div>
 		</div>
 	</section>

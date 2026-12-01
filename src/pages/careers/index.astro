@@ -3,7 +3,7 @@
 // codes mapped to UK jobs.
 import Page from '../../layouts/Page.astro';
 import { CAREER_TYPES } from '../../careers/registry';
-import { ONET_CREDIT } from '../../careers/content';
+import OnetOnlineCredit from '../../components/OnetOnlineCredit.astro';
 ---
 
 <Page title="Holland codes and UK jobs: the six interest types" description="The six interest types from the O*NET Interest Profiler, each with twenty UK job titles linked to National Careers Service profiles, and how the types combine into a code." breadcrumb="Careers">
@@ -50,7 +50,7 @@ import { ONET_CREDIT } from '../../careers/content';
 		<div class="wrap row">
 			<div class="aside"><h2>Sources and licence</h2></div>
 			<div class="main">
-				<p data-licence-line>{ONET_CREDIT} <a href="https://www.onetcenter.org/license_tools.html" rel="noopener">O*NET Career Exploration Tools licence</a>. UK job profiles are from the <a href="https://nationalcareers.service.gov.uk/" rel="noopener">National Careers Service</a>.</p>
+				<OnetOnlineCredit> UK job profiles are from the <a href="https://nationalcareers.service.gov.uk/" rel="noopener">National Careers Service</a>.</OnetOnlineCredit>
 			</div>
 		</div>
 	</section>

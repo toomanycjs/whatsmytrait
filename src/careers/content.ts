@@ -29,4 +29,3 @@ export interface CareerTypeContent {
 }
 
 export const NCS = 'https://nationalcareers.service.gov.uk/job-profiles/';
-export const ONET_CREDIT = 'This page includes information from the O*NET Career Exploration Tools by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY-ND 4.0 license. O*NET® is a trademark of USDOL/ETA.';
